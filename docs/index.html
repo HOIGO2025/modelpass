@@ -60,17 +60,17 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 </style>
 <div class="wrap">
 <h1>ModelPass 中控 <span class="en">Control Panel</span></h1>
-<div class="sub">开源模型元数据的每日观测记录 · 序列起点 2026-09-04 · 生成于 2026-11-28T03:10:05Z<br><span class="en">A daily record of open model metadata. Series origin 2026-09-04, page generated 2026-11-28T03:10:05Z.</span></div>
-<div class="banner ok"><div class="big">运行正常 <span class="en">Healthy</span></div><div class="why">最近一次成功采集 2026-11-28T03:10:03Z,0.0 小时前 · 连续 86 天无缺口<div class="en">Last successful collection 2026-11-28T03:10:03Z, 0.0h ago · 86 consecutive days with no gap.</div></div></div>
+<div class="sub">开源模型元数据的每日观测记录 · 序列起点 2026-09-04 · 生成于 2026-12-01T03:10:09Z<br><span class="en">A daily record of open model metadata. Series origin 2026-09-04, page generated 2026-12-01T03:10:09Z.</span></div>
+<div class="banner warn"><div class="big">运行中,但序列有缺口 <span class="en">Running, with gaps</span></div><div class="why">自起点以来有 2 天没有任何采集记录。<div class="en">2 day(s) since the origin have no collection at all. Those days are gone for good.</div></div></div>
 <h2>累计 <span class="en">Totals</span></h2><div class="grid">
-<div class="card"><div class="n">87,969</div><div class="l">观测记录<span class="en">observations</span></div></div>
-<div class="card"><div class="n">1,679</div><div class="l">追踪的模型<span class="en">models tracked</span></div></div>
-<div class="card"><div class="n">86</div><div class="l">覆盖天数<span class="en">days covered</span></div></div>
-<div class="card"><div class="n">0</div><div class="l">缺失天数<span class="en">days missing</span></div></div>
+<div class="card"><div class="n">88,969</div><div class="l">观测记录<span class="en">observations</span></div></div>
+<div class="card"><div class="n">1,698</div><div class="l">追踪的模型<span class="en">models tracked</span></div></div>
+<div class="card"><div class="n">87</div><div class="l">覆盖天数<span class="en">days covered</span></div></div>
+<div class="card"><div class="n">2</div><div class="l">缺失天数<span class="en">days missing</span></div></div>
 <div class="card"><div class="n">16</div><div class="l">high 级变更<span class="en">high-severity changes</span></div></div>
-<div class="card"><div class="n">680</div><div class="l">medium 级变更<span class="en">medium-severity changes</span></div></div>
+<div class="card"><div class="n">693</div><div class="l">medium 级变更<span class="en">medium-severity changes</span></div></div>
 </div>
-<div class="banner ok" style="margin-top:10px"><div class="big">异地副本:正常 <span class="en">Off-host copy: current</span></div><div class="why">13.7 小时前拉取,87 份归档校验通过,0 份失败,共 293 MB。<div class="en">Pulled 13.7h ago · 87 archives verified, 0 failed · 293 MB.</div></div></div>
+<div class="banner ok" style="margin-top:10px"><div class="big">异地副本:正常 <span class="en">Off-host copy: current</span></div><div class="why">13.6 小时前拉取,88 份归档校验通过,0 份失败,共 296 MB。<div class="en">Pulled 13.6h ago · 88 archives verified, 0 failed · 296 MB.</div></div></div>
 <h2>每日运行 · 一格一天 <span class="en">Daily runs — one cell per day</span></h2>
 <div class="cal">
 <div class="d warn" title="2026-09-04 partial"></div>
@@ -159,10 +159,26 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 <div class="d ok" title="2026-11-26 success"></div>
 <div class="d ok" title="2026-11-27 success"></div>
 <div class="d ok" title="2026-11-28 success"></div>
+<div class="d " title="2026-11-29 missing"></div>
+<div class="d " title="2026-11-30 missing"></div>
+<div class="d ok" title="2026-12-01 success"></div>
 </div>
 <div class="legend"><span><i style="background:var(--ok)"></i>成功 success</span><span><i style="background:var(--warn)"></i>部分失败 partial</span><span><i style="background:var(--bad)"></i>失败 failed</span><span><i style="background:var(--none)"></i>没跑,这一天永久丢失 &nbsp;·&nbsp; never ran, that day is gone for good</span></div>
 <h2>值得看的变更 · high 与 medium <span class="en">Notable changes — high and medium</span></h2>
 <div class="tw"><table><tr><th>日期 date</th><th>级别 severity</th><th>模型 model</th><th>字段 field</th><th>变化 before → after</th></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF" rel="noopener">AtomicChat/Inkling-2-Mini-Uncensored-GGUF</a></td><td><code>revision</code></td><td><code>c5667da36fe35da026fbee394d00547a921e98ab → 08c8d66f208fc48bb0d801cd5374e38fc691cfd3</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/jesdga/Qwen3.8-Flash-Next-Basalt" rel="noopener">jesdga/Qwen3.8-Flash-Next-Basalt</a></td><td><code>revision</code></td><td><code>fc721830e519ab52012d372e89b90d9a7df30ff2 → ba4f945556ceab750076bdbea8b1b3a7b8bf34a8</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/runmyai/Qwen3.8-Flash-Next-TokenWing" rel="noopener">runmyai/Qwen3.8-Flash-Next-TokenWing</a></td><td><code>revision</code></td><td><code>a44cebfec5b73dd81db4de22630ec53f3c71a0b2 → ad49cacf22b1486667db17f5684a6bb26ba2e11f</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized" rel="noopener">chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</a></td><td><code>revision</code></td><td><code>af0343c259513913de8056af85819c70f627d681 → e057781265075971dfcdcf891d6f607dd397b188</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/nphSi/Z-Image-Lora" rel="noopener">nphSi/Z-Image-Lora</a></td><td><code>revision</code></td><td><code>4702326492c15ea54ba7eebebcbce0106c57b054 → de0e1200d04632024404c310c9507b3488bde0e9</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/ibm-granite/granite-docling-258M" rel="noopener">ibm-granite/granite-docling-258M</a></td><td><code>revision</code></td><td><code>982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe → cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF" rel="noopener">agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF</a></td><td><code>revision</code></td><td><code>9755622f2dc17e4175c9dc65cf4f973e8c220f26 → 3ed83d4d98a144d34edb3ca564bcecb41f5066dd</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF" rel="noopener">agentionai/Qwen3.8-Flash-Next-Gyro-GGUF</a></td><td><code>revision</code></td><td><code>3cb6d6c0048ff65be53cf81e53f1849899924ea1 → fb134ad6f72722f0830db6afd05e32d397ea68d1</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/Comfy-Org/Pixal3D" rel="noopener">Comfy-Org/Pixal3D</a></td><td><code>revision</code></td><td><code>f37641be376725d324c56626007cc477f1249a69 → 18e1dedea2294d98e81a74897e6e760fb268ac07</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/Comfy-Org/SeedVR2" rel="noopener">Comfy-Org/SeedVR2</a></td><td><code>revision</code></td><td><code>df48879708206a403d2a61acd55578c2e80fd233 → a31b4bb015e3c4c5e0f518cfbe071c808e3929ce</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base" rel="noopener">Alibaba-NLP/gte-multilingual-reranker-base</a></td><td><code>revision</code></td><td><code>8215cf04918ba6f7b6a62bb44238ce2953d8831c → 9ba3cad4568fc0c9299265c963d1eb11df23840d</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/audio-cpp/audio.cpp-gguf" rel="noopener">audio-cpp/audio.cpp-gguf</a></td><td><code>revision</code></td><td><code>dac3915042a8ddfbb79f87b108214fda57e4b753 → 6ce7ba8b319aa35d385a9481d69fc03de14ac72f</code></td></tr>
+<tr><td>2026-12-01</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/baidu/Unlimited-OCR" rel="noopener">baidu/Unlimited-OCR</a></td><td><code>revision</code></td><td><code>8249d20b2822a7d8a4c22c8d8c9069b5ac36bda3 → 17613a82366d5139300f00cf8984aef90dbfe57f</code></td></tr>
 <tr><td>2026-11-28</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF" rel="noopener">AtomicChat/Inkling-2-Mini-Uncensored-GGUF</a></td><td><code>revision</code></td><td><code>c311009ce2b34e35c07a0f374b7eeff24a8d95c6 → c5667da36fe35da026fbee394d00547a921e98ab</code></td></tr>
 <tr><td>2026-11-28</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/nphSi/Z-Image-Lora" rel="noopener">nphSi/Z-Image-Lora</a></td><td><code>revision</code></td><td><code>e31c1894ebb67423342769ad2b53ca641ad8d073 → 4702326492c15ea54ba7eebebcbce0106c57b054</code></td></tr>
 <tr><td>2026-11-28</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF" rel="noopener">agentionai/Qwen3.8-Flash-Next-Gyro-GGUF</a></td><td><code>revision</code></td><td><code>cd23c6471022c233b7014913a6e471501539d2ba → 3cb6d6c0048ff65be53cf81e53f1849899924ea1</code></td></tr>
@@ -190,27 +206,14 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 <tr><td>2026-11-25</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/audio-cpp/audio.cpp-gguf" rel="noopener">audio-cpp/audio.cpp-gguf</a></td><td><code>revision</code></td><td><code>8aa1ea478487ca24608573bbc7c4f4e3ecac3f91 → 047ec541cc3f7e50c583acd56e0177ae286c4078</code></td></tr>
 <tr><td>2026-11-25</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/moonshotai/Kimi-K3" rel="noopener">moonshotai/Kimi-K3</a></td><td><code>revision</code></td><td><code>1f5d44f794ef598de7b6f529ef7923729b7e5408 → c7945ea0e737dcaddd22c68ddb7639b1407c081c</code></td></tr>
 <tr><td>2026-11-25</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" rel="noopener">MiniMaxAI/MiniMax-H3</a></td><td><code>revision</code></td><td><code>1cc7549f2cf0af8ff2f09b24f3c57303c8aa6317 → 12253298adb81e36757eabebb81d2ba1c0cc70cc</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill high">high</span></td><td class="wrapok"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8" rel="noopener">Qwen/Qwen3.8-Flash-Next-FP8</a></td><td><code>is_gated</code></td><td><code>0 → 1</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill high">high</span></td><td class="wrapok"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" rel="noopener">Qwen/Qwen3.8-Flash-Next</a></td><td><code>is_gated</code></td><td><code>0 → 1</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/unsloth/Inkling-2-Mini-GGUF" rel="noopener">unsloth/Inkling-2-Mini-GGUF</a></td><td><code>revision</code></td><td><code>45fd08764f2b0bf16b03a5483a80e5c7aaec8772 → 8078d149286eec7193795413b9e0643da6d11fa1</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/nphSi/Z-Image-Lora" rel="noopener">nphSi/Z-Image-Lora</a></td><td><code>revision</code></td><td><code>ae30db608bb603dafa88289cacf85d1571b18df4 → 9c95cd8f4a34be7a9d47e1b53cfcc12c9cb75bbc</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/Comfy-Org/MiniMax-H3-Image" rel="noopener">Comfy-Org/MiniMax-H3-Image</a></td><td><code>revision</code></td><td><code>89c635085f539d03ad35485ed542c5a286e3c6d6 → a70325ac34ca5c0c83df578bb5e02237460c1d8d</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF" rel="noopener">agentionai/Qwen3.8-Flash-Next-Gyro-GGUF</a></td><td><code>revision</code></td><td><code>dc9e8a57022bc57103906ab77cf165d2efdb4559 → f3034aabaf4b40f02edcb52bc584d057f1da9914</code></td></tr>
-<tr><td>2026-11-24</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/audio-cpp/audio.cpp-gguf" rel="noopener">audio-cpp/audio.cpp-gguf</a></td><td><code>revision</code></td><td><code>5140b027d3c416e5e3719002f98f09a196e0db6a → 8aa1ea478487ca24608573bbc7c4f4e3ecac3f91</code></td></tr>
-<tr><td>2026-11-23</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/fidel1234/Krea2" rel="noopener">fidel1234/Krea2</a></td><td><code>revision</code></td><td><code>1fc1b4ffd73f3f19cdc8d9f2efd1df77116e5de4 → 56e64d7fe89ad6c82d8b1827db0affb444e7be01</code></td></tr>
-<tr><td>2026-11-23</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF" rel="noopener">ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF</a></td><td><code>revision</code></td><td><code>1e664931451831589ce16389a55e0d5605dd4bc5 → 22f1fb9eb4846bdea6bce6b32fc96f05c9db5f6b</code></td></tr>
-<tr><td>2026-11-23</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8" rel="noopener">Qwen/Qwen3.8-Flash-Next-FP8</a></td><td><code>revision</code></td><td><code>236dfdf285828023ca3bcd3f37366c58a3469b13 → 7fb48d708ca6cd8eeed8f4db0433be18af96984f</code></td></tr>
-<tr><td>2026-11-22</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/nphSi/Z-Image-Lora" rel="noopener">nphSi/Z-Image-Lora</a></td><td><code>revision</code></td><td><code>63849293b85401966ece3d309155e66cc422437c → ae30db608bb603dafa88289cacf85d1571b18df4</code></td></tr>
-<tr><td>2026-11-22</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/fidel1234/Krea2" rel="noopener">fidel1234/Krea2</a></td><td><code>revision</code></td><td><code>5b4c4b551221b127011fc21bc2517d12f68004af → 1fc1b4ffd73f3f19cdc8d9f2efd1df77116e5de4</code></td></tr>
-<tr><td>2026-11-22</td><td><span class="pill medium">medium</span></td><td class="wrapok"><a href="https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF" rel="noopener">agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF</a></td><td><code>revision</code></td><td><code>ea3bd58cd257d371b65ea54a644e4f61f4bd4156 → 9755622f2dc17e4175c9dc65cf4f973e8c220f26</code></td></tr>
 </table></div>
 <h2>声明的许可证 vs 仓库里真有的文件 <span class="en">Declared licence vs. a licence file in the repo</span></h2>
-<div class="banner"><div class="big">1133 / 1550 个模型声明了许可证,但仓库里没有任何许可证文件<span class="en"> declare a licence but ship no licence file</span></div><div class="why">占声明总数的 73%。model card 上的一行 YAML 随时可以改,改了不留痕 —— 除非有人每天记录。另有 129 个模型连声明都没有,51 个需要申请才能下载(gated)。<div class="en">73% of everything that declares one. That declaration is a line of YAML in a model card: it can be rewritten at any time and leaves no trace behind — unless somebody is writing it down every day. A further 129 models declare no licence at all, and 51 are gated.</div></div><div class="bar"><i style="width:73%"></i></div></div>
+<div class="banner"><div class="big">1147 / 1566 个模型声明了许可证,但仓库里没有任何许可证文件<span class="en"> declare a licence but ship no licence file</span></div><div class="why">占声明总数的 73%。model card 上的一行 YAML 随时可以改,改了不留痕 —— 除非有人每天记录。另有 132 个模型连声明都没有,51 个需要申请才能下载(gated)。<div class="en">73% of everything that declares one. That declaration is a line of YAML in a model card: it can be rewritten at any time and leaves no trace behind — unless somebody is writing it down every day. A further 132 models declare no licence at all, and 51 are gated.</div></div><div class="bar"><i style="width:73%"></i></div></div>
 <div class="tw"><table><tr><th>许可证 licence</th><th>模型数 models</th><th>其中无文件 no file</th><th>比例 share</th></tr>
-<tr><td><code>apache-2.0</code></td><td>880</td><td>690</td><td>78%</td></tr>
-<tr><td><code>mit</code></td><td>283</td><td>231</td><td>82%</td></tr>
-<tr><td><code>other</code></td><td>215</td><td>81</td><td>38%</td></tr>
-<tr><td><code>cc-by-nc-4.0</code></td><td>34</td><td>30</td><td>88%</td></tr>
+<tr><td><code>apache-2.0</code></td><td>891</td><td>700</td><td>79%</td></tr>
+<tr><td><code>mit</code></td><td>284</td><td>232</td><td>82%</td></tr>
+<tr><td><code>other</code></td><td>217</td><td>82</td><td>38%</td></tr>
+<tr><td><code>cc-by-nc-4.0</code></td><td>36</td><td>32</td><td>89%</td></tr>
 <tr><td><code>gemma</code></td><td>21</td><td>21</td><td>100%</td></tr>
 <tr><td><code>cc-by-4.0</code></td><td>19</td><td>15</td><td>79%</td></tr>
 <tr><td><code>cc-by-nc-sa-4.0</code></td><td>12</td><td>10</td><td>83%</td></tr>
@@ -220,6 +223,7 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 </table></div>
 <h2>最近的运行 <span class="en">Recent runs</span></h2>
 <div class="tw"><table><tr><th>#</th><th>开始 started (UTC)</th><th>状态 status</th><th>尝试 attempted</th><th>成功 ok</th><th>失败 failed</th></tr>
+<tr><td>89</td><td><code>2026-12-01T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 <tr><td>88</td><td><code>2026-11-28T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 <tr><td>87</td><td><code>2026-11-27T03:00:00Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 <tr><td>86</td><td><code>2026-11-26T03:00:03Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
@@ -231,10 +235,10 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 <tr><td>80</td><td><code>2026-11-20T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 <tr><td>79</td><td><code>2026-11-19T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 <tr><td>78</td><td><code>2026-11-18T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
-<tr><td>77</td><td><code>2026-11-17T03:00:01Z</code></td><td><span class="pill low">success</span></td><td>1000</td><td>1000</td><td>0</td></tr>
 </table></div>
 <h2>归档存证 <span class="en">Archive integrity</span></h2>
 <div class="tw"><table><tr><th>日期 date</th><th>归档 archive</th><th>merkle root</th></tr>
+<tr><td>2026-12-01</td><td><code>2026-12-01.jsonl.gz</code></td><td><code>930e78e22440aa14b0b0eef5347f71458dc069f98955dd073f26b0fe3feb0295</code></td></tr>
 <tr><td>2026-11-28</td><td><code>2026-11-28.jsonl.gz</code></td><td><code>52b364650d29891dfc4d243b89afba994d60f885da7462c613007123793c6343</code></td></tr>
 <tr><td>2026-11-27</td><td><code>2026-11-27.jsonl.gz</code></td><td><code>2242796b3f7d26da30eceab6530a150da5be27c8c018feded27b8e116aaf7e02</code></td></tr>
 <tr><td>2026-11-26</td><td><code>2026-11-26.jsonl.gz</code></td><td><code>e3f1f06ac2d7b1be801c19d991afb983f8958a791ed12c2312d6d163afa10555</code></td></tr>
@@ -244,7 +248,6 @@ h2 .en{font-size:11px;letter-spacing:.04em;margin-left:6px}
 <tr><td>2026-11-22</td><td><code>2026-11-22.jsonl.gz</code></td><td><code>52a894d45a18172538678a59111b7e670bb364f71806fa22b1d14ff90445a943</code></td></tr>
 <tr><td>2026-11-21</td><td><code>2026-11-21.jsonl.gz</code></td><td><code>a7ff4c7ecdff34b268acfcba966f6455b62340d6a9700c8b85c9a73709ea104b</code></td></tr>
 <tr><td>2026-11-20</td><td><code>2026-11-20.jsonl.gz</code></td><td><code>d4b7b5757cd72509fecbba28801bda302b82152cc952e229ad5f9fa02e007e71</code></td></tr>
-<tr><td>2026-11-19</td><td><code>2026-11-19.jsonl.gz</code></td><td><code>5fc61628f404ef9763f3ad18d0e2a062db15cb51939f62191be96e894edd3912</code></td></tr>
 </table></div>
 <div class="foot">这一页由每日采集任务生成,没有服务器、没有数据库连接、没有需要维护的服务 —— 它只是一个文件。观测只增不改;本页与摘要都是派生结果,可随时重算。归档以 SHA-256 与 Merkle root 存证。<br><span class="en">Generated by the daily collection job. No server, no database connection, nothing to keep alive — it is just a file. Observations are append-only; this page and the daily summaries are derived and can be recomputed at any time. Archives are pinned by SHA-256 and a Merkle root.</span><br><a href="https://github.com/HOIGO2025/modelpass" rel="noopener">https://github.com/HOIGO2025/modelpass</a> · <code>status.json</code> 提供机器可读的同一份数据 <span class="en">— the same data, machine-readable.</span></div>
 </div>
