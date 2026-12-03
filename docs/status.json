@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T03:10:08Z",
- "last_success": "2026-12-02T03:10:05Z",
+ "generated_at": "2026-12-03T03:10:06Z",
+ "last_success": "2026-12-03T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 89969,
- "entities": 1702,
+ "observations": 90969,
+ "entities": 1706,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -93,7 +93,8 @@
   "2026-11-27",
   "2026-11-28",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -184,30 +185,31 @@
   "2026-11-27": "success",
   "2026-11-28": "success",
   "2026-12-01": "success",
-  "2026-12-02": "success"
+  "2026-12-02": "success",
+  "2026-12-03": "success"
  },
- "days_covered": 88,
+ "days_covered": 89,
  "days_missing": 2,
  "changes_by_severity": {
   "high": 16,
-  "low": 113637,
-  "medium": 707
+  "low": 115434,
+  "medium": 722
  },
- "declared": 1569,
+ "declared": 1573,
  "has_file": 434,
- "gap": 1149,
+ "gap": 1153,
  "undeclared": 133,
- "gated": 50,
+ "gated": 49,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 892,
-   "nofile": 701
+   "total": 894,
+   "nofile": 703
   },
   {
    "lic": "mit",
-   "total": 284,
-   "nofile": 232
+   "total": 285,
+   "nofile": 233
   },
   {
    "lic": "other",
@@ -251,14 +253,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-01T13:31:15Z",
-  "archives_ok": 89,
+  "pulled_at": "2026-12-02T13:31:25Z",
+  "archives_ok": 90,
   "archives_failed": 0,
-  "mirror_kb": 306988,
+  "mirror_kb": 310668,
   "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-03",
+   "archive_path": "data/raw/huggingface/2026-12-03.jsonl.gz",
+   "archive_sha256": "abdfa4b56dad9fe6afb66478398812ab737951703b3c0840f2b80dee98bd9b61",
+   "merkle_root": "596d4f909843eb4ef39eda41201e1d7acfdfa16ee65331dfd6894013ff3658ab"
+  },
   {
    "d": "2026-12-02",
    "archive_path": "data/raw/huggingface/2026-12-02.jsonl.gz",
@@ -312,12 +320,6 @@
    "archive_path": "data/raw/huggingface/2026-11-22.jsonl.gz",
    "archive_sha256": "69baab2233d800bbc3423568c38097e2e70c5409938ee608abf60db1c90d55b5",
    "merkle_root": "52a894d45a18172538678a59111b7e670bb364f71806fa22b1d14ff90445a943"
-  },
-  {
-   "d": "2026-11-21",
-   "archive_path": "data/raw/huggingface/2026-11-21.jsonl.gz",
-   "archive_sha256": "887089e10c03dac9e9d33be3f937e4f7ec37d7c3f52249f425e605038ce6285b",
-   "merkle_root": "a7ff4c7ecdff34b268acfcba966f6455b62340d6a9700c8b85c9a73709ea104b"
   }
  ],
  "calendar": [
@@ -680,9 +682,133 @@
   {
    "date": "2026-12-02",
    "status": "success"
+  },
+  {
+   "date": "2026-12-03",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b4c7a828e2dc413922bdb38e6adefe7b7f34e8ee",
+   "new_value": "8791efb5bfab3e165adc67e79e305a60ce7a3223",
+   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a4f1d5442ea284bc8e5a3b3e1a4d528f7d6caacb",
+   "new_value": "ac476eaa998e2828f703e2be7d2a36f4cdfa2d4a",
+   "external_id": "RedHatAI/Qwen2.5-7B-Instruct-FP8-dynamic"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e057781265075971dfcdcf891d6f607dd397b188",
+   "new_value": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
+   "external_id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e0f60cce12790d28e567c43cb3f5d9ae49cbb214",
+   "new_value": "3022e543de5186f1604a85d8e95410fcc3aac64c",
+   "external_id": "ai-coustics/quail-voice-focus"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "790f0576d2d77dd5322aa0603a470bd9e3a3d1f6",
+   "new_value": "b7b02b9b0e128b5961be3226ce85d71cd52a94a7",
+   "external_id": "RedHatAI/Qwen3.5-9B-FP8-dynamic"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "9d716770ac7477776de5f891f70cdf98b003a5cd",
+   "new_value": "04a9ae820cb9dc3ad6a5382734d088b8b64361ab",
+   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "5557756b8dce33ac72f2bd702b11729fdba3b839",
+   "new_value": "3915921bd348e2f4007df67d52eda3fc942f4bc9",
+   "external_id": "RedHatAI/gemma-4-26B-A4B-it-NVFP4"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "98eb3357afd966c25cadd082c7f830eafde7aa52",
+   "new_value": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
+   "external_id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "444abe2a0ef1d6fd226b31de0b94133430b4de8e",
+   "new_value": "713cb98d202144a8b153da9fe023a4304a7fd097",
+   "external_id": "nlpai-lab/KURE-v1"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "f5b0b790eebb89033c48091c26abf74c1b385940",
+   "new_value": "84fd9c328d3324d03012b9096446aa2685b0a01f",
+   "external_id": "AtomicChat/Qwen3.8-Flash-Next-GGUF"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fe298279ea567cbd36c6d2ee0579a50efe0eed67",
+   "new_value": "84fea44fa3feb0e336899539b92b4b8942994200",
+   "external_id": "DeepBeepMeep/MiniMax-H3"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "ed35d7abe5d940da41b4ff06eb482feb0be8cb44",
+   "new_value": "24225d6fc3613bb4367d1b48953d2c35722c9135",
+   "external_id": "RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d7242548c457ab4b45bd3adb8937f2659af4739d",
+   "new_value": "5f5219032b1eff7a928d54a3f89c363ec6d3f57e",
+   "external_id": "RedHatAI/gemma-4-31B-it-FP8-block"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "31a2741c28d47202d98c3a5618f4532d5589ebc5",
+   "new_value": "1bb9a04f43992ebb2ad28bcdb79bf14fc6ddf101",
+   "external_id": "circlestone-labs/Anima"
+  },
+  {
+   "detected_date": "2026-12-03",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e94a930c8e9b8a7d3763e449289c261c9c7d3e5e",
+   "new_value": "9b478f8aa61ef26aadb72a337403eacbc545649b",
+   "external_id": "RedHatAI/Qwen3.6-35B-A3B-NVFP4"
+  },
   {
    "detected_date": "2026-12-02",
    "severity": "medium",
@@ -882,126 +1008,6 @@
    "old_value": "8215cf04918ba6f7b6a62bb44238ce2953d8831c",
    "new_value": "9ba3cad4568fc0c9299265c963d1eb11df23840d",
    "external_id": "Alibaba-NLP/gte-multilingual-reranker-base"
-  },
-  {
-   "detected_date": "2026-12-01",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "dac3915042a8ddfbb79f87b108214fda57e4b753",
-   "new_value": "6ce7ba8b319aa35d385a9481d69fc03de14ac72f",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-01",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8249d20b2822a7d8a4c22c8d8c9069b5ac36bda3",
-   "new_value": "17613a82366d5139300f00cf8984aef90dbfe57f",
-   "external_id": "baidu/Unlimited-OCR"
-  },
-  {
-   "detected_date": "2026-11-28",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c311009ce2b34e35c07a0f374b7eeff24a8d95c6",
-   "new_value": "c5667da36fe35da026fbee394d00547a921e98ab",
-   "external_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-11-28",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e31c1894ebb67423342769ad2b53ca641ad8d073",
-   "new_value": "4702326492c15ea54ba7eebebcbce0106c57b054",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-11-28",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "cd23c6471022c233b7014913a6e471501539d2ba",
-   "new_value": "3cb6d6c0048ff65be53cf81e53f1849899924ea1",
-   "external_id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF"
-  },
-  {
-   "detected_date": "2026-11-28",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "43046b85ec22d584a13f8098c2ed39c889e129c2",
-   "new_value": "297aa8f81ab7e152fa70c00de64e2da596d50572",
-   "external_id": "google/timesfm-3.0-pytorch"
-  },
-  {
-   "detected_date": "2026-11-27",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "82b34b9b0e5bc2e3e7b6d617ec8cc3e0f9692ee2",
-   "new_value": "c311009ce2b34e35c07a0f374b7eeff24a8d95c6",
-   "external_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-11-27",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d243fa89e6a5e09928cf52880d87bf831aa04aef",
-   "new_value": "e31c1894ebb67423342769ad2b53ca641ad8d073",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-11-27",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "980eac2998ce76c55aee3b332cc8bb8007833708",
-   "new_value": "72ad9e997d03724e100aa0ca86200cd67ab5e8f2",
-   "external_id": "ampixa/sanoTTS"
-  },
-  {
-   "detected_date": "2026-11-27",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8031d2e6ce6631b7fc45629dddfc00271116d981",
-   "new_value": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
-   "external_id": "distil-whisper/distil-large-v3"
-  },
-  {
-   "detected_date": "2026-11-27",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "49b093a39c19169a8a81721dcc541e07e945232f",
-   "new_value": "69ecadd4932572caf956135d41cbcdbd697aa442",
-   "external_id": "Lightricks/LTX-2.5"
-  },
-  {
-   "detected_date": "2026-11-26",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e8a2cecf0e78914f07cc27b9be711a9b2c7561d9",
-   "new_value": "0bdc580634ceac4c4d921f452777bf44228de9af",
-   "external_id": "ggml-org/Inkling-2-Mini-GGUF"
-  },
-  {
-   "detected_date": "2026-11-26",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "bcdcd40ac8e4aaa742540f15c0909fd062b51466",
-   "new_value": "d243fa89e6a5e09928cf52880d87bf831aa04aef",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-11-26",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "927f5be31280298a51cf29af8a29cb111ed812c5",
-   "new_value": "6bc7caf42bfcd5873ed76309cd0785cb1f550f51",
-   "external_id": "hindsight-ai/hs-rerank-1"
-  },
-  {
-   "detected_date": "2026-11-26",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c61022955565d143035dd4b0994fb6654c9c4899",
-   "new_value": "501d259894bf0de607ee4aa6f8a564a14d0c6b63",
-   "external_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4"
   }
  ]
 }
