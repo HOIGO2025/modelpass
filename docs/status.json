@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T03:10:13Z",
- "last_success": "2026-12-04T03:10:10Z",
+ "generated_at": "2026-12-07T03:10:04Z",
+ "last_success": "2026-12-07T03:10:02Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 91969,
- "entities": 1712,
+ "observations": 92969,
+ "entities": 1736,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -95,7 +95,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-07"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -188,40 +189,41 @@
   "2026-12-01": "success",
   "2026-12-02": "success",
   "2026-12-03": "success",
-  "2026-12-04": "success"
+  "2026-12-04": "success",
+  "2026-12-07": "success"
  },
- "days_covered": 90,
- "days_missing": 2,
+ "days_covered": 91,
+ "days_missing": 4,
  "changes_by_severity": {
   "high": 16,
-  "low": 116770,
-  "medium": 733
+  "low": 118217,
+  "medium": 745
  },
- "declared": 1578,
- "has_file": 437,
- "gap": 1155,
+ "declared": 1602,
+ "has_file": 446,
+ "gap": 1170,
  "undeclared": 134,
- "gated": 49,
+ "gated": 50,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 897,
-   "nofile": 705
+   "total": 911,
+   "nofile": 713
   },
   {
    "lic": "mit",
-   "total": 286,
-   "nofile": 233
+   "total": 287,
+   "nofile": 234
   },
   {
    "lic": "other",
-   "total": 219,
-   "nofile": 82
+   "total": 225,
+   "nofile": 85
   },
   {
    "lic": "cc-by-nc-4.0",
-   "total": 37,
-   "nofile": 33
+   "total": 38,
+   "nofile": 34
   },
   {
    "lic": "gemma",
@@ -230,8 +232,8 @@
   },
   {
    "lic": "cc-by-4.0",
-   "total": 19,
-   "nofile": 15
+   "total": 20,
+   "nofile": 16
   },
   {
    "lic": "cc-by-nc-sa-4.0",
@@ -255,14 +257,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-03T13:35:23Z",
-  "archives_ok": 91,
+  "pulled_at": "2026-12-06T17:36:29Z",
+  "archives_ok": 92,
   "archives_failed": 0,
-  "mirror_kb": 315016,
-  "hours_ago": 13.6,
+  "mirror_kb": 317972,
+  "hours_ago": 9.6,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-07",
+   "archive_path": "data/raw/huggingface/2026-12-07.jsonl.gz",
+   "archive_sha256": "14d0ad0d2528ac8ee76fee1ca680220115fe28af1076282daf1d923808ddd6fb",
+   "merkle_root": "76f17a31ada9e59090ee5ee8cda537e31d715ae61e516c8287083472c89b15eb"
+  },
   {
    "d": "2026-12-04",
    "archive_path": "data/raw/huggingface/2026-12-04.jsonl.gz",
@@ -316,12 +324,6 @@
    "archive_path": "data/raw/huggingface/2026-11-24.jsonl.gz",
    "archive_sha256": "3b00f3d2cc94748d432ad58266f3a4e16e18e5cbeb2c8e1c5dcd48c187e55648",
    "merkle_root": "c0ac9dd9e8ce7867f462a569c3f979b2fadb265ddbb2053ced77bdc53a087953"
-  },
-  {
-   "d": "2026-11-23",
-   "archive_path": "data/raw/huggingface/2026-11-23.jsonl.gz",
-   "archive_sha256": "97bbcc7eeb8c00f8824d51b137d6f06e1f2795d17ac2cceab3e5df1abc99ee3d",
-   "merkle_root": "e281d1b7280f81d7e530846a75c9a31f7f1289dd4f6b1bef44fb477160e4a619"
   }
  ],
  "calendar": [
@@ -692,9 +694,117 @@
   {
    "date": "2026-12-04",
    "status": "success"
+  },
+  {
+   "date": "2026-12-05",
+   "status": "missing"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "missing"
+  },
+  {
+   "date": "2026-12-07",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "24c7a4e2fa535b7596efeb60360ad1fc62dddeb3",
+   "new_value": "c8d6992c4303fa930fdf2888aca70be96aef3aa4",
+   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
+   "new_value": "79d823a994650dd1d9ba3222f2950a4cc088570a",
+   "external_id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "9151555993ee864d8d6948d583466eb828e8763d",
+   "new_value": "19343138675296bdf260bd5183d395742e151391",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "c6453f674da4d30f5737092d9371114cae3ca063",
+   "new_value": "e3a9111856b987a3863334d521f1d7472e6ec3b1",
+   "external_id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "3ed83d4d98a144d34edb3ca564bcecb41f5066dd",
+   "new_value": "f184ca4a172dcb79a9ad4decd19881a9a9605f4c",
+   "external_id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "ca1b9e0c9a1552f43e3f6e6a02a0d9d501bb8a49",
+   "new_value": "fb2330c27fa946dceee90ed146ce02fac5f18790",
+   "external_id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a7b283027639c520725ceaf3cd14c7eec9efdf6a",
+   "new_value": "f44c863b852ca96f4ebbcf3027aa30e9801517da",
+   "external_id": "agentionai/Qwen3.8-27B-AP-GGUF"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "61b85e3d937fbbacb387714180e8182823512523",
+   "new_value": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+   "external_id": "pnnbao-ump/VieNeu-TTS-v3-Turbo"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fe7b14808cccbbe2984b05e6fbfd71127f11008f",
+   "new_value": "ee30aa56280d3bdb703e2cb43b07d4cba4d5c11e",
+   "external_id": "Musixmatch/umberto-commoncrawl-cased-v1"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b87d4399991fc86b925ba9b01a083beb81bb0790",
+   "new_value": "723c8f701466a72d676b76bc4215b6c2b5ba01e5",
+   "external_id": "DeepBeepMeep/MiniMax-H3"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3",
+   "new_value": "680397a54fcb7164b8bbcbb6c124b15f225f0806",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
+  {
+   "detected_date": "2026-12-07",
+   "severity": "medium",
+   "field": "base_model_ref",
+   "old_value": "[\"kobimusic/dettato\",\"kobimusic/dettato-evidence\",\"kobimusic/dettato-grouper\",\"kobimusic/dettato-drums\",\"gradium/phonon-40m-fr\",\"gradium/phonon-40m-multilingual\",\"Reson8/Rumble-2-Flash\",\"ASLP-lab/M5-TTS-50M-VoiceClone\",\"ASLP-lab/M5-TTS-50M-CustomVoice\",\"ASLP-lab/M5-TTS-Audio-Tokenizer\",\"ibm-granite/granite-speech-5.0-2b\",\"VoxDance-Lab/VoxMel-0.6B\",\"charactr/vocos-mel-24khz\",\"alibabasglab/MossFormer2_SR_48K\",\"alibabasglab/MossFormer2_SE_48K\",\"alibabasglab/MossFormer2_SS_16K\",\"oruk/orukeet\",\"HeartMuLa/MuLaCover\",\"OpenMOSS-Team/MOSS-SoundEffect-v2.0\",\"MiniMaxAI/MiniMax-H3\",\"ACE-Step/Ace-Step1.5\",\"ACE-Step/acestep-v15-base\",\"Aratako/Irodori-TTS-500M-v3\",\"Aratako/Irodori-TTS-600M-v3-VoiceDesign\",\"Aratako/Irodori-TTS-v4.1-Small\",\"Aratako/MioCodec-25Hz-44.1kHz-v2\",\"Aratako/MioTTS-1.7B\",\"Aratako/Semantic-DACVAE-Japanese-32dim\",\"Banafo/Kroko-ASR\",\"ConwayResearch/Underdog-Bark-3.0\",\"dots-studio/dots.tts-mf\",\"dots-studio/dots.tts-soar\",\"FermionResearch/Phonon-2\",\"fishaudio/s2-pro\",\"FunAudioLLM/Fun-ASR-Nano-2512-hf\",\"ai-sage/GigaAM-Multilingual\",\"ai-sage/GigaAM-v3\",\"HeartMuLa/HeartCodec-oss-20260123\",\"HeartMuLa/HeartMuLa-oss-3B\",\"HeartMuLa/HeartMuLaGen\",\"IndexTeam/IndexTTS-2\",\"IndexTeam/IndexTTS-2.5\",\"ASLP-lab/MeanVC2\",\"OpenBMB/VoxCPM2\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-v2\",\"OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5\",\"OpenMOSS-Team/MOSS-TTS-Nano-100M\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-ASR-1.7B-hf\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-Tokenizer-12Hz\",\"ResembleAI/chatterbox\",\"RMSnow/Vevo2\",\"bosonai/higgs-audio-v3-stt\",\"bosonai/higgs-audio-v3-tts-4b\",\"k2-fsa/OmniVoice\",\"KaleComputer/kale-tts-1-nano\",\"KaleComputer/kale-tts-1-tiny\",\"KittenML/kitten-tts-2\",\"kyutai/pocket-tts\",\"llm-jp/llm-jp-3-150m\",\"microsoft/VibeVoice-1.5B\",\"microsoft/VibeVoice-ASR\",\"microsoft/VibeVoice-ASR-Streaming-7B\",\"mistralai/Voxtral-Mini-4B-Realtime-2602\",\"mlx-community/SeedVC-MLX\",\"mlx-community/mel-roformer-mlx\",\"mlx-community/supertonic-3-mlx\",\"mlx-community/wavlm-base-plus-mlx\",\"MuScriptor/muscriptor-small\",\"neuphonic/neutts-2e\",\"syvai/hviske-v5.3\",\"nvidia/diar_sortformer_4spk-v1\",\"nvidia/magpie_tts_multilingual_357m\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"nvidia/parakeet-tdt-0.6b-v3\",\"nvidia/personaplex-7b-v1\",\"owensong/Inflect-Micro-v2\",\"stabilityai/stable-audio-3-medium\",\"stabilityai/stable-audio-3-small-music\",\"stabilityai/stable-audio-3-small-sfx\",\"third-intelligence/Haas-ja-v1.0\"]",
+   "new_value": "[\"myned-ai/pocket-tts-greek\",\"KittenML/kitten-tts-2-mini\",\"KittenML/kitten-tts-mini-0.8\",\"ASLP-lab/YingMusic-Singer-Plus\",\"Ekam/Libra-TTS\",\"kobimusic/dettato\",\"kobimusic/dettato-evidence\",\"kobimusic/dettato-grouper\",\"kobimusic/dettato-drums\",\"gradium/phonon-40m-fr\",\"gradium/phonon-40m-multilingual\",\"Reson8/Rumble-2-Flash\",\"ASLP-lab/M5-TTS-50M-VoiceClone\",\"ASLP-lab/M5-TTS-50M-CustomVoice\",\"ASLP-lab/M5-TTS-Audio-Tokenizer\",\"ibm-granite/granite-speech-5.0-2b\",\"VoxDance-Lab/VoxMel-0.6B\",\"charactr/vocos-mel-24khz\",\"alibabasglab/MossFormer2_SR_48K\",\"alibabasglab/MossFormer2_SE_48K\",\"alibabasglab/MossFormer2_SS_16K\",\"oruk/orukeet\",\"HeartMuLa/MuLaCover\",\"OpenMOSS-Team/MOSS-SoundEffect-v2.0\",\"MiniMaxAI/MiniMax-H3\",\"ACE-Step/Ace-Step1.5\",\"ACE-Step/acestep-v15-base\",\"Aratako/Irodori-TTS-500M-v3\",\"Aratako/Irodori-TTS-600M-v3-VoiceDesign\",\"Aratako/Irodori-TTS-v4.1-Small\",\"Aratako/MioCodec-25Hz-44.1kHz-v2\",\"Aratako/MioTTS-1.7B\",\"Aratako/Semantic-DACVAE-Japanese-32dim\",\"Banafo/Kroko-ASR\",\"ConwayResearch/Underdog-Bark-3.0\",\"dots-studio/dots.tts-mf\",\"dots-studio/dots.tts-soar\",\"FermionResearch/Phonon-2\",\"fishaudio/s2-pro\",\"FunAudioLLM/Fun-ASR-Nano-2512-hf\",\"ai-sage/GigaAM-Multilingual\",\"ai-sage/GigaAM-Multilingual-v2\",\"ai-sage/GigaAM-v3\",\"HeartMuLa/HeartCodec-oss-20260123\",\"HeartMuLa/HeartMuLa-oss-3B\",\"HeartMuLa/HeartMuLaGen\",\"IndexTeam/IndexTTS-2\",\"IndexTeam/IndexTTS-2.5\",\"ASLP-lab/MeanVC2\",\"OpenBMB/VoxCPM2\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-v2\",\"OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5\",\"OpenMOSS-Team/MOSS-TTS-Nano-100M\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-ASR-1.7B-hf\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-Tokenizer-12Hz\",\"ResembleAI/chatterbox\",\"RMSnow/Vevo2\",\"bosonai/higgs-audio-v3-stt\",\"bosonai/higgs-audio-v3-tts-4b\",\"k2-fsa/OmniVoice\",\"KaleComputer/kale-tts-1-nano\",\"KaleComputer/kale-tts-1-tiny\",\"KittenML/kitten-tts-2\",\"kyutai/pocket-tts\",\"llm-jp/llm-jp-3-150m\",\"microsoft/VibeVoice-1.5B\",\"microsoft/VibeVoice-ASR\",\"microsoft/VibeVoice-ASR-Streaming-7B\",\"mistralai/Voxtral-Mini-4B-Realtime-2602\",\"mlx-community/SeedVC-MLX\",\"mlx-community/mel-roformer-mlx\",\"mlx-community/supertonic-3-mlx\",\"mlx-community/wavlm-base-plus-mlx\",\"MuScriptor/muscriptor-small\",\"neuphonic/neutts-2e\",\"syvai/hviske-v5.3\",\"nvidia/diar_sortformer_4spk-v1\",\"nvidia/magpie_tts_multilingual_357m\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"nvidia/parakeet-tdt-0.6b-v3\",\"nvidia/personaplex-7b-v1\",\"owensong/Inflect-Micro-v2\",\"stabilityai/stable-audio-3-medium\",\"stabilityai/stable-audio-3-small-music\",\"stabilityai/stable-audio-3-small-sfx\",\"third-intelligence/Haas-ja-v1.0\"]",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
   {
    "detected_date": "2026-12-04",
    "severity": "medium",
@@ -918,102 +1028,6 @@
    "old_value": "ad49cacf22b1486667db17f5684a6bb26ba2e11f",
    "new_value": "c821f00ff9acc5fb406b0a4005b0b68d990f6c38",
    "external_id": "runmyai/Qwen3.8-Flash-Next-TokenWing"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "24d33ddeffd21374e8b04a84f93eb73a645fc74e",
-   "new_value": "4de83c75b119a35a7f09bd15f824cf4543de45f3",
-   "external_id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b2dc3ee9a0216898684d8d0607009626662724d4",
-   "new_value": "52bdd5ab4e9ba97ca8238436919764c093c51299",
-   "external_id": "philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ab8472660ac61fac25f1af43fac2599d52a8a775",
-   "new_value": "0924f827befbb4f3db4cea8a07dc74fa94024662",
-   "external_id": "tencent/Hy-MT2-7B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "a0c709d9fac510f2c807aa3af52872340dc37a4a",
-   "new_value": "6c541cd9ceb0f6ae60efb2c29fb597a498203db1",
-   "external_id": "tencent/Hy-MT2-1.8B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "a5445ea43d2733470400bd7cf341582cdcd68152",
-   "new_value": "ed65318e2da62a2936e22dbf33f238795bcd2436",
-   "external_id": "ornith-ai/Ornith-1.5-397B-FP8"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "065b3455fd85b2059927b3ac0ed26e559a3d4b46",
-   "new_value": "aa5bea3c6a0d1d4c68ed6223c9783d872c25f282",
-   "external_id": "ornith-ai/Ornith-1.5-397B-NVFP4"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8f6cc8a7aea505364523f84ccf37706e8aea0ee7",
-   "new_value": "ce1e106dc0899629a6373e24137ebd892512ae28",
-   "external_id": "ornith-ai/Ornith-1.5-397B"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "da05e475e3266b30efbdc98befdf7888a069bbcc",
-   "new_value": "fe298279ea567cbd36c6d2ee0579a50efe0eed67",
-   "external_id": "DeepBeepMeep/MiniMax-H3"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "771a73943cafcf88d496c423ea5dd3a1622b1c10",
-   "new_value": "248088bd7ec1a958554385a3538a554365f46def",
-   "external_id": "ornith-ai/Ornith-1.5-397B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6e0b2da2112573380abfb6a1435a60a994b254f2",
-   "new_value": "31a2741c28d47202d98c3a5618f4532d5589ebc5",
-   "external_id": "circlestone-labs/Anima"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c1869413dece09109e55b7dcc2c77ef382b0d0bd",
-   "new_value": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
-   "external_id": "ggml-org/Qwen3.8-27B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c7945ea0e737dcaddd22c68ddb7639b1407c081c",
-   "new_value": "0352df43ab9ad7b90c37b473adbcdda2d4a7a66b",
-   "external_id": "moonshotai/Kimi-K3"
   }
  ]
 }
