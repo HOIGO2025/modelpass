@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T03:10:04Z",
- "last_success": "2026-12-07T03:10:02Z",
+ "generated_at": "2026-12-08T03:56:15Z",
+ "last_success": "2026-12-08T03:56:12Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 92969,
- "entities": 1736,
+ "observations": 93969,
+ "entities": 1743,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -96,7 +96,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -190,25 +191,26 @@
   "2026-12-02": "success",
   "2026-12-03": "success",
   "2026-12-04": "success",
-  "2026-12-07": "success"
+  "2026-12-07": "success",
+  "2026-12-08": "success"
  },
- "days_covered": 91,
+ "days_covered": 92,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 16,
-  "low": 118217,
-  "medium": 745
+  "low": 119536,
+  "medium": 753
  },
- "declared": 1602,
- "has_file": 446,
- "gap": 1170,
- "undeclared": 134,
+ "declared": 1608,
+ "has_file": 447,
+ "gap": 1175,
+ "undeclared": 135,
  "gated": 50,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 911,
-   "nofile": 713
+   "total": 915,
+   "nofile": 717
   },
   {
    "lic": "mit",
@@ -217,8 +219,8 @@
   },
   {
    "lic": "other",
-   "total": 225,
-   "nofile": 85
+   "total": 227,
+   "nofile": 86
   },
   {
    "lic": "cc-by-nc-4.0",
@@ -257,14 +259,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-06T17:36:29Z",
-  "archives_ok": 92,
+  "pulled_at": "2026-12-07T04:31:23Z",
+  "archives_ok": 93,
   "archives_failed": 0,
-  "mirror_kb": 317972,
-  "hours_ago": 9.6,
+  "mirror_kb": 322320,
+  "hours_ago": 23.4,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-08",
+   "archive_path": "data/raw/huggingface/2026-12-08.jsonl.gz",
+   "archive_sha256": "4417eb0bcf823cedb73167d0856eda00e63f241ae9793bbef5c9201ada959abe",
+   "merkle_root": "8187db87a132f7878036d3e9c6546891d09d2b00f98d1191844cfbf49db1ea47"
+  },
   {
    "d": "2026-12-07",
    "archive_path": "data/raw/huggingface/2026-12-07.jsonl.gz",
@@ -318,12 +326,6 @@
    "archive_path": "data/raw/huggingface/2026-11-25.jsonl.gz",
    "archive_sha256": "f9b7386da33460071f489b3784900493dfafb9af7619c1da3c442bcc85fcebd2",
    "merkle_root": "b16a67b2572ee27c8a62021f8a78d65f26457e3f3f4f7be014717353c294a5ac"
-  },
-  {
-   "d": "2026-11-24",
-   "archive_path": "data/raw/huggingface/2026-11-24.jsonl.gz",
-   "archive_sha256": "3b00f3d2cc94748d432ad58266f3a4e16e18e5cbeb2c8e1c5dcd48c187e55648",
-   "merkle_root": "c0ac9dd9e8ce7867f462a569c3f979b2fadb265ddbb2053ced77bdc53a087953"
   }
  ],
  "calendar": [
@@ -706,9 +708,77 @@
   {
    "date": "2026-12-07",
    "status": "success"
+  },
+  {
+   "date": "2026-12-08",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8d5b27684bcfd9c4950f443ac727a8802716aa4d",
+   "new_value": "3d1e574e197542d0609eb1a29729cdb6e8498602",
+   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d6cec190754f0c03e18b8e20bb48768f55ab6914",
+   "new_value": "adc42b50ad912f36717a5c8836bd1922a18caac7",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+   "new_value": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+   "external_id": "ggml-org/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "ba0c5c9d155d34392e68273e50d182deee651f1d",
+   "new_value": "4bcd4fe6e84c725270e24ef55865bbda0b0db246",
+   "external_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "85a51187d937d87d799be9a10fa30732ee31432c",
+   "new_value": "252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
+   "external_id": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "19343138675296bdf260bd5183d395742e151391",
+   "new_value": "91b9f35dd4ddc33c30b62a00a6d3b2aebac266ed",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8e2c9cdc73d22834e739bae141d527e360a66846",
+   "new_value": "c98e106706b36b3e21b83fd61fd81c5efb28dd96",
+   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-08",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "1487f0040dafa89a042bd50ad783c285f7c2b9d9",
+   "new_value": "548b081b382991e758257d6c5c3b1e4e19cf7b76",
+   "external_id": "DeepBeepMeep/Wan2.1"
+  },
   {
    "detected_date": "2026-12-07",
    "severity": "medium",
@@ -964,70 +1034,6 @@
    "old_value": "444abe2a0ef1d6fd226b31de0b94133430b4de8e",
    "new_value": "713cb98d202144a8b153da9fe023a4304a7fd097",
    "external_id": "nlpai-lab/KURE-v1"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "f5b0b790eebb89033c48091c26abf74c1b385940",
-   "new_value": "84fd9c328d3324d03012b9096446aa2685b0a01f",
-   "external_id": "AtomicChat/Qwen3.8-Flash-Next-GGUF"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fe298279ea567cbd36c6d2ee0579a50efe0eed67",
-   "new_value": "84fea44fa3feb0e336899539b92b4b8942994200",
-   "external_id": "DeepBeepMeep/MiniMax-H3"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ed35d7abe5d940da41b4ff06eb482feb0be8cb44",
-   "new_value": "24225d6fc3613bb4367d1b48953d2c35722c9135",
-   "external_id": "RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d7242548c457ab4b45bd3adb8937f2659af4739d",
-   "new_value": "5f5219032b1eff7a928d54a3f89c363ec6d3f57e",
-   "external_id": "RedHatAI/gemma-4-31B-it-FP8-block"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "31a2741c28d47202d98c3a5618f4532d5589ebc5",
-   "new_value": "1bb9a04f43992ebb2ad28bcdb79bf14fc6ddf101",
-   "external_id": "circlestone-labs/Anima"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e94a930c8e9b8a7d3763e449289c261c9c7d3e5e",
-   "new_value": "9b478f8aa61ef26aadb72a337403eacbc545649b",
-   "external_id": "RedHatAI/Qwen3.6-35B-A3B-NVFP4"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "395a8428a54ac4349e5ac7ffa6a0d3bdc160f0ab",
-   "new_value": "b4c7a828e2dc413922bdb38e6adefe7b7f34e8ee",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-02",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ad49cacf22b1486667db17f5684a6bb26ba2e11f",
-   "new_value": "c821f00ff9acc5fb406b0a4005b0b68d990f6c38",
-   "external_id": "runmyai/Qwen3.8-Flash-Next-TokenWing"
   }
  ]
 }
