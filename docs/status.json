@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T03:56:15Z",
- "last_success": "2026-12-08T03:56:12Z",
+ "generated_at": "2026-12-09T03:10:06Z",
+ "last_success": "2026-12-09T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 93969,
- "entities": 1743,
+ "observations": 94969,
+ "entities": 1752,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -97,7 +97,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -192,25 +193,26 @@
   "2026-12-03": "success",
   "2026-12-04": "success",
   "2026-12-07": "success",
-  "2026-12-08": "success"
+  "2026-12-08": "success",
+  "2026-12-09": "success"
  },
- "days_covered": 92,
+ "days_covered": 93,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 16,
-  "low": 119536,
-  "medium": 753
+  "low": 120869,
+  "medium": 770
  },
- "declared": 1608,
- "has_file": 447,
- "gap": 1175,
+ "declared": 1617,
+ "has_file": 449,
+ "gap": 1182,
  "undeclared": 135,
- "gated": 50,
+ "gated": 51,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 915,
-   "nofile": 717
+   "total": 920,
+   "nofile": 721
   },
   {
    "lic": "mit",
@@ -219,18 +221,18 @@
   },
   {
    "lic": "other",
-   "total": 227,
-   "nofile": 86
+   "total": 229,
+   "nofile": 87
   },
   {
    "lic": "cc-by-nc-4.0",
-   "total": 38,
-   "nofile": 34
+   "total": 39,
+   "nofile": 35
   },
   {
    "lic": "gemma",
-   "total": 21,
-   "nofile": 21
+   "total": 22,
+   "nofile": 22
   },
   {
    "lic": "cc-by-4.0",
@@ -259,14 +261,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-07T04:31:23Z",
-  "archives_ok": 93,
+  "pulled_at": "2026-12-08T16:04:25Z",
+  "archives_ok": 94,
   "archives_failed": 0,
-  "mirror_kb": 322320,
-  "hours_ago": 23.4,
+  "mirror_kb": 325328,
+  "hours_ago": 11.1,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-09",
+   "archive_path": "data/raw/huggingface/2026-12-09.jsonl.gz",
+   "archive_sha256": "2a055714cde15f2d47f3982a5d1d444615eef4488e06d999db4152a66f27e38e",
+   "merkle_root": "408f6661ec0e53e12d8e269c881b4df7937d80a9c82eba689684dfa2c3298c2b"
+  },
   {
    "d": "2026-12-08",
    "archive_path": "data/raw/huggingface/2026-12-08.jsonl.gz",
@@ -320,12 +328,6 @@
    "archive_path": "data/raw/huggingface/2026-11-26.jsonl.gz",
    "archive_sha256": "5eaabf7e3c008395e4a5fc51bb44252a2f2a3b3bcca54e50eabaadd21b2ae1cc",
    "merkle_root": "e3f1f06ac2d7b1be801c19d991afb983f8958a791ed12c2312d6d163afa10555"
-  },
-  {
-   "d": "2026-11-25",
-   "archive_path": "data/raw/huggingface/2026-11-25.jsonl.gz",
-   "archive_sha256": "f9b7386da33460071f489b3784900493dfafb9af7619c1da3c442bcc85fcebd2",
-   "merkle_root": "b16a67b2572ee27c8a62021f8a78d65f26457e3f3f4f7be014717353c294a5ac"
   }
  ],
  "calendar": [
@@ -712,9 +714,149 @@
   {
    "date": "2026-12-08",
    "status": "success"
+  },
+  {
+   "date": "2026-12-09",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "44ffdcf79f095f919c39039aec829d7591813fe9",
+   "new_value": "5ad37d0645bfce69cab202c1077fad1243e25bed",
+   "external_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e41f3637798568c4e0f7844bf14c217bbbe0f69e",
+   "new_value": "be0314cb8e869650794a139c336a62af475ec561",
+   "external_id": "strata-engine/Qwen4-35B-A3B-Strata"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "3d1e574e197542d0609eb1a29729cdb6e8498602",
+   "new_value": "57f0a3b65a7de902caea6825b1c6bd6d940f2276",
+   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "4bcd4fe6e84c725270e24ef55865bbda0b0db246",
+   "new_value": "95e7771c7eddf10c46201b6f425bf03d353b175c",
+   "external_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "096fef2f967efa50c25529adda0c59637e2b4477",
+   "new_value": "228c0f88c3f6c4dcb8f70997e8390b0a1f6d3f2b",
+   "external_id": "DavidAU/Qwen3.8-Flash-Next-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "91b9f35dd4ddc33c30b62a00a6d3b2aebac266ed",
+   "new_value": "f1948dc40b56281d9bfe517414d7352a68291c4f",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8f7a37c94a4c58b04c8287300c53f11d2e208eae",
+   "new_value": "0a1604157a6c659480e779361a61f809451d0d49",
+   "external_id": "gradium/phonon-31m-en"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "5b252386ba615bd464a5a26597560eaba87dae5c",
+   "new_value": "5836ee09721235682afe7229595b688e7ba750bb",
+   "external_id": "ATH-MaaS/OvisOCR3"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a70325ac34ca5c0c83df578bb5e02237460c1d8d",
+   "new_value": "bacff39403ac8e4a4cb6e34d5a130455b3da3bf2",
+   "external_id": "Comfy-Org/MiniMax-H3-Image"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e39a32a6335c43deb28cef75f04dbf34f71de783",
+   "new_value": "56aa460d5964e6f8443804a76195998d87eb7b81",
+   "external_id": "DavidAU/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fa309d64a136563539ec74a1c1e3f57536396a1f",
+   "new_value": "8e64511817f257e1620efc7c7b3b583fcf4bd14f",
+   "external_id": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "657b80fe61334271ae8b7f6cece7f289845abbdb",
+   "new_value": "0a8e81d2720160e3807bfc564c6723932d79507d",
+   "external_id": "DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "dd57fcf4d123831b0996c97d0702f0033ecf76fd",
+   "new_value": "8e56f83ceae3a35cc465c544f5fbaf71e8a6c789",
+   "external_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "c5d70cf08a2b0e4671e17cf2cc0ce3d822eae83a",
+   "new_value": "656cb7ad4d195117c79944ff077a534cd4714819",
+   "external_id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "723c8f701466a72d676b76bc4215b6c2b5ba01e5",
+   "new_value": "bc4ff4c252410549ee91f5abb6c6e106d567b195",
+   "external_id": "DeepBeepMeep/MiniMax-H3"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "4d47954f2ef8277567a20508dd3f88def5404455",
+   "new_value": "44338b9e1de418f4b7452a8289159d6ae48774cb",
+   "external_id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF"
+  },
+  {
+   "detected_date": "2026-12-09",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "680397a54fcb7164b8bbcbb6c124b15f225f0806",
+   "new_value": "445cb2157d72040b54cff1809424bd072fa9707b",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
   {
    "detected_date": "2026-12-08",
    "severity": "medium",
@@ -898,142 +1040,6 @@
    "old_value": "3022e543de5186f1604a85d8e95410fcc3aac64c",
    "new_value": "98f25dfa6e20b4cf5cb0e902170a85fba933e4ec",
    "external_id": "ai-coustics/quail-voice-focus"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "04a9ae820cb9dc3ad6a5382734d088b8b64361ab",
-   "new_value": "8e2c9cdc73d22834e739bae141d527e360a66846",
-   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fb134ad6f72722f0830db6afd05e32d397ea68d1",
-   "new_value": "ca1b9e0c9a1552f43e3f6e6a02a0d9d501bb8a49",
-   "external_id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "501d259894bf0de607ee4aa6f8a564a14d0c6b63",
-   "new_value": "dd57fcf4d123831b0996c97d0702f0033ecf76fd",
-   "external_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "5248f46c55dd8099b96b239836aac2a8b3f45c01",
-   "new_value": "1487f0040dafa89a042bd50ad783c285f7c2b9d9",
-   "external_id": "DeepBeepMeep/Wan2.1"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "84fea44fa3feb0e336899539b92b4b8942994200",
-   "new_value": "b87d4399991fc86b925ba9b01a083beb81bb0790",
-   "external_id": "DeepBeepMeep/MiniMax-H3"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6a3a4c30e5e74446d4f8b6afd05b2f2da970f470",
-   "new_value": "9e84705eba309a1db6799078fb55566bade873c2",
-   "external_id": "datalab-to/surya-ocr-2-gguf"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6ce7ba8b319aa35d385a9481d69fc03de14ac72f",
-   "new_value": "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "af93b47dba1b47b6640c86ccf487ed2260ab9a09",
-   "new_value": "9f4aae71e1d68e40f99af49362db6c8ad3c6d551",
-   "external_id": "datalab-to/chandra-ocr-2"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b4c7a828e2dc413922bdb38e6adefe7b7f34e8ee",
-   "new_value": "8791efb5bfab3e165adc67e79e305a60ce7a3223",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "a4f1d5442ea284bc8e5a3b3e1a4d528f7d6caacb",
-   "new_value": "ac476eaa998e2828f703e2be7d2a36f4cdfa2d4a",
-   "external_id": "RedHatAI/Qwen2.5-7B-Instruct-FP8-dynamic"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e057781265075971dfcdcf891d6f607dd397b188",
-   "new_value": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
-   "external_id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e0f60cce12790d28e567c43cb3f5d9ae49cbb214",
-   "new_value": "3022e543de5186f1604a85d8e95410fcc3aac64c",
-   "external_id": "ai-coustics/quail-voice-focus"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "790f0576d2d77dd5322aa0603a470bd9e3a3d1f6",
-   "new_value": "b7b02b9b0e128b5961be3226ce85d71cd52a94a7",
-   "external_id": "RedHatAI/Qwen3.5-9B-FP8-dynamic"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "9d716770ac7477776de5f891f70cdf98b003a5cd",
-   "new_value": "04a9ae820cb9dc3ad6a5382734d088b8b64361ab",
-   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "5557756b8dce33ac72f2bd702b11729fdba3b839",
-   "new_value": "3915921bd348e2f4007df67d52eda3fc942f4bc9",
-   "external_id": "RedHatAI/gemma-4-26B-A4B-it-NVFP4"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "98eb3357afd966c25cadd082c7f830eafde7aa52",
-   "new_value": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
-   "external_id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-03",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "444abe2a0ef1d6fd226b31de0b94133430b4de8e",
-   "new_value": "713cb98d202144a8b153da9fe023a4304a7fd097",
-   "external_id": "nlpai-lab/KURE-v1"
   }
  ]
 }
