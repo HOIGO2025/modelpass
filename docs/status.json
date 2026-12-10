@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T03:10:06Z",
- "last_success": "2026-12-09T03:10:04Z",
+ "generated_at": "2026-12-10T03:10:07Z",
+ "last_success": "2026-12-10T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 94969,
- "entities": 1752,
+ "observations": 95969,
+ "entities": 1760,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -98,7 +98,8 @@
   "2026-12-04",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -194,29 +195,30 @@
   "2026-12-04": "success",
   "2026-12-07": "success",
   "2026-12-08": "success",
-  "2026-12-09": "success"
+  "2026-12-09": "success",
+  "2026-12-10": "success"
  },
- "days_covered": 93,
+ "days_covered": 94,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 16,
-  "low": 120869,
-  "medium": 770
+  "low": 122198,
+  "medium": 777
  },
- "declared": 1617,
- "has_file": 449,
- "gap": 1182,
- "undeclared": 135,
+ "declared": 1623,
+ "has_file": 451,
+ "gap": 1187,
+ "undeclared": 137,
  "gated": 51,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 920,
-   "nofile": 721
+   "total": 925,
+   "nofile": 726
   },
   {
    "lic": "mit",
-   "total": 287,
+   "total": 288,
    "nofile": 234
   },
   {
@@ -261,14 +263,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-08T16:04:25Z",
-  "archives_ok": 94,
+  "pulled_at": "2026-12-09T17:04:06Z",
+  "archives_ok": 95,
   "archives_failed": 0,
-  "mirror_kb": 325328,
-  "hours_ago": 11.1,
+  "mirror_kb": 329056,
+  "hours_ago": 10.1,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-10",
+   "archive_path": "data/raw/huggingface/2026-12-10.jsonl.gz",
+   "archive_sha256": "cc5a626d3649f9ad119a13edaef55f8e952256d74c802e34b8b8f1f8583ffab1",
+   "merkle_root": "1041e06c158421d33a5dcd48f62b1d5a175042997345a9b4b023aed35aa88aa0"
+  },
   {
    "d": "2026-12-09",
    "archive_path": "data/raw/huggingface/2026-12-09.jsonl.gz",
@@ -322,12 +330,6 @@
    "archive_path": "data/raw/huggingface/2026-11-27.jsonl.gz",
    "archive_sha256": "fda13e3ca71d30ac8472ffdec451279b1fda3a48e8bf620b280267d3f9ebc880",
    "merkle_root": "2242796b3f7d26da30eceab6530a150da5be27c8c018feded27b8e116aaf7e02"
-  },
-  {
-   "d": "2026-11-26",
-   "archive_path": "data/raw/huggingface/2026-11-26.jsonl.gz",
-   "archive_sha256": "5eaabf7e3c008395e4a5fc51bb44252a2f2a3b3bcca54e50eabaadd21b2ae1cc",
-   "merkle_root": "e3f1f06ac2d7b1be801c19d991afb983f8958a791ed12c2312d6d163afa10555"
   }
  ],
  "calendar": [
@@ -718,9 +720,69 @@
   {
    "date": "2026-12-09",
    "status": "success"
+  },
+  {
+   "date": "2026-12-10",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "57f0a3b65a7de902caea6825b1c6bd6d940f2276",
+   "new_value": "4fb875b2d5464e9e0db9071a43d78f9786720b03",
+   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "adc42b50ad912f36717a5c8836bd1922a18caac7",
+   "new_value": "57285de72954480f6d2a9016670fc8376ce8c4ab",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
+   "new_value": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+   "external_id": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "61b46da72d98a5227bfb5fd41505d4ca337af1d3",
+   "new_value": "01d530efc9a6520541bf3f31e902cfe6b833f170",
+   "external_id": "peasantsmith/Hy4-Flash-Maya-GGUF"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "f1948dc40b56281d9bfe517414d7352a68291c4f",
+   "new_value": "5a6c0417cbd8c1b75ae2a1d70853ec9f4e7ab8d1",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "0a6fbf3e420801c827095c665996850137f9497e",
+   "new_value": "c568dc8238e7233fdaeb9f4e538e20a7d604028f",
+   "external_id": "FINAL-Bench/POCKET-Darwin-180B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-10",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "02f0d3eefb59528799653d16735818801177ef1f",
+   "new_value": "6676014092425d9eb192d4f2974b5f04d5d6ca02",
+   "external_id": "Comfy-Org/Qwen3-VL"
+  },
   {
    "detected_date": "2026-12-09",
    "severity": "medium",
@@ -984,62 +1046,6 @@
    "old_value": "61b85e3d937fbbacb387714180e8182823512523",
    "new_value": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
    "external_id": "pnnbao-ump/VieNeu-TTS-v3-Turbo"
-  },
-  {
-   "detected_date": "2026-12-07",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fe7b14808cccbbe2984b05e6fbfd71127f11008f",
-   "new_value": "ee30aa56280d3bdb703e2cb43b07d4cba4d5c11e",
-   "external_id": "Musixmatch/umberto-commoncrawl-cased-v1"
-  },
-  {
-   "detected_date": "2026-12-07",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b87d4399991fc86b925ba9b01a083beb81bb0790",
-   "new_value": "723c8f701466a72d676b76bc4215b6c2b5ba01e5",
-   "external_id": "DeepBeepMeep/MiniMax-H3"
-  },
-  {
-   "detected_date": "2026-12-07",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3",
-   "new_value": "680397a54fcb7164b8bbcbb6c124b15f225f0806",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-07",
-   "severity": "medium",
-   "field": "base_model_ref",
-   "old_value": "[\"kobimusic/dettato\",\"kobimusic/dettato-evidence\",\"kobimusic/dettato-grouper\",\"kobimusic/dettato-drums\",\"gradium/phonon-40m-fr\",\"gradium/phonon-40m-multilingual\",\"Reson8/Rumble-2-Flash\",\"ASLP-lab/M5-TTS-50M-VoiceClone\",\"ASLP-lab/M5-TTS-50M-CustomVoice\",\"ASLP-lab/M5-TTS-Audio-Tokenizer\",\"ibm-granite/granite-speech-5.0-2b\",\"VoxDance-Lab/VoxMel-0.6B\",\"charactr/vocos-mel-24khz\",\"alibabasglab/MossFormer2_SR_48K\",\"alibabasglab/MossFormer2_SE_48K\",\"alibabasglab/MossFormer2_SS_16K\",\"oruk/orukeet\",\"HeartMuLa/MuLaCover\",\"OpenMOSS-Team/MOSS-SoundEffect-v2.0\",\"MiniMaxAI/MiniMax-H3\",\"ACE-Step/Ace-Step1.5\",\"ACE-Step/acestep-v15-base\",\"Aratako/Irodori-TTS-500M-v3\",\"Aratako/Irodori-TTS-600M-v3-VoiceDesign\",\"Aratako/Irodori-TTS-v4.1-Small\",\"Aratako/MioCodec-25Hz-44.1kHz-v2\",\"Aratako/MioTTS-1.7B\",\"Aratako/Semantic-DACVAE-Japanese-32dim\",\"Banafo/Kroko-ASR\",\"ConwayResearch/Underdog-Bark-3.0\",\"dots-studio/dots.tts-mf\",\"dots-studio/dots.tts-soar\",\"FermionResearch/Phonon-2\",\"fishaudio/s2-pro\",\"FunAudioLLM/Fun-ASR-Nano-2512-hf\",\"ai-sage/GigaAM-Multilingual\",\"ai-sage/GigaAM-v3\",\"HeartMuLa/HeartCodec-oss-20260123\",\"HeartMuLa/HeartMuLa-oss-3B\",\"HeartMuLa/HeartMuLaGen\",\"IndexTeam/IndexTTS-2\",\"IndexTeam/IndexTTS-2.5\",\"ASLP-lab/MeanVC2\",\"OpenBMB/VoxCPM2\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-v2\",\"OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5\",\"OpenMOSS-Team/MOSS-TTS-Nano-100M\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-ASR-1.7B-hf\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-Tokenizer-12Hz\",\"ResembleAI/chatterbox\",\"RMSnow/Vevo2\",\"bosonai/higgs-audio-v3-stt\",\"bosonai/higgs-audio-v3-tts-4b\",\"k2-fsa/OmniVoice\",\"KaleComputer/kale-tts-1-nano\",\"KaleComputer/kale-tts-1-tiny\",\"KittenML/kitten-tts-2\",\"kyutai/pocket-tts\",\"llm-jp/llm-jp-3-150m\",\"microsoft/VibeVoice-1.5B\",\"microsoft/VibeVoice-ASR\",\"microsoft/VibeVoice-ASR-Streaming-7B\",\"mistralai/Voxtral-Mini-4B-Realtime-2602\",\"mlx-community/SeedVC-MLX\",\"mlx-community/mel-roformer-mlx\",\"mlx-community/supertonic-3-mlx\",\"mlx-community/wavlm-base-plus-mlx\",\"MuScriptor/muscriptor-small\",\"neuphonic/neutts-2e\",\"syvai/hviske-v5.3\",\"nvidia/diar_sortformer_4spk-v1\",\"nvidia/magpie_tts_multilingual_357m\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"nvidia/parakeet-tdt-0.6b-v3\",\"nvidia/personaplex-7b-v1\",\"owensong/Inflect-Micro-v2\",\"stabilityai/stable-audio-3-medium\",\"stabilityai/stable-audio-3-small-music\",\"stabilityai/stable-audio-3-small-sfx\",\"third-intelligence/Haas-ja-v1.0\"]",
-   "new_value": "[\"myned-ai/pocket-tts-greek\",\"KittenML/kitten-tts-2-mini\",\"KittenML/kitten-tts-mini-0.8\",\"ASLP-lab/YingMusic-Singer-Plus\",\"Ekam/Libra-TTS\",\"kobimusic/dettato\",\"kobimusic/dettato-evidence\",\"kobimusic/dettato-grouper\",\"kobimusic/dettato-drums\",\"gradium/phonon-40m-fr\",\"gradium/phonon-40m-multilingual\",\"Reson8/Rumble-2-Flash\",\"ASLP-lab/M5-TTS-50M-VoiceClone\",\"ASLP-lab/M5-TTS-50M-CustomVoice\",\"ASLP-lab/M5-TTS-Audio-Tokenizer\",\"ibm-granite/granite-speech-5.0-2b\",\"VoxDance-Lab/VoxMel-0.6B\",\"charactr/vocos-mel-24khz\",\"alibabasglab/MossFormer2_SR_48K\",\"alibabasglab/MossFormer2_SE_48K\",\"alibabasglab/MossFormer2_SS_16K\",\"oruk/orukeet\",\"HeartMuLa/MuLaCover\",\"OpenMOSS-Team/MOSS-SoundEffect-v2.0\",\"MiniMaxAI/MiniMax-H3\",\"ACE-Step/Ace-Step1.5\",\"ACE-Step/acestep-v15-base\",\"Aratako/Irodori-TTS-500M-v3\",\"Aratako/Irodori-TTS-600M-v3-VoiceDesign\",\"Aratako/Irodori-TTS-v4.1-Small\",\"Aratako/MioCodec-25Hz-44.1kHz-v2\",\"Aratako/MioTTS-1.7B\",\"Aratako/Semantic-DACVAE-Japanese-32dim\",\"Banafo/Kroko-ASR\",\"ConwayResearch/Underdog-Bark-3.0\",\"dots-studio/dots.tts-mf\",\"dots-studio/dots.tts-soar\",\"FermionResearch/Phonon-2\",\"fishaudio/s2-pro\",\"FunAudioLLM/Fun-ASR-Nano-2512-hf\",\"ai-sage/GigaAM-Multilingual\",\"ai-sage/GigaAM-Multilingual-v2\",\"ai-sage/GigaAM-v3\",\"HeartMuLa/HeartCodec-oss-20260123\",\"HeartMuLa/HeartMuLa-oss-3B\",\"HeartMuLa/HeartMuLaGen\",\"IndexTeam/IndexTTS-2\",\"IndexTeam/IndexTTS-2.5\",\"ASLP-lab/MeanVC2\",\"OpenBMB/VoxCPM2\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano\",\"OpenMOSS-Team/MOSS-Audio-Tokenizer-v2\",\"OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5\",\"OpenMOSS-Team/MOSS-TTS-Nano-100M\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-ASR-1.7B-hf\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-Tokenizer-12Hz\",\"ResembleAI/chatterbox\",\"RMSnow/Vevo2\",\"bosonai/higgs-audio-v3-stt\",\"bosonai/higgs-audio-v3-tts-4b\",\"k2-fsa/OmniVoice\",\"KaleComputer/kale-tts-1-nano\",\"KaleComputer/kale-tts-1-tiny\",\"KittenML/kitten-tts-2\",\"kyutai/pocket-tts\",\"llm-jp/llm-jp-3-150m\",\"microsoft/VibeVoice-1.5B\",\"microsoft/VibeVoice-ASR\",\"microsoft/VibeVoice-ASR-Streaming-7B\",\"mistralai/Voxtral-Mini-4B-Realtime-2602\",\"mlx-community/SeedVC-MLX\",\"mlx-community/mel-roformer-mlx\",\"mlx-community/supertonic-3-mlx\",\"mlx-community/wavlm-base-plus-mlx\",\"MuScriptor/muscriptor-small\",\"neuphonic/neutts-2e\",\"syvai/hviske-v5.3\",\"nvidia/diar_sortformer_4spk-v1\",\"nvidia/magpie_tts_multilingual_357m\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"nvidia/parakeet-tdt-0.6b-v3\",\"nvidia/personaplex-7b-v1\",\"owensong/Inflect-Micro-v2\",\"stabilityai/stable-audio-3-medium\",\"stabilityai/stable-audio-3-small-music\",\"stabilityai/stable-audio-3-small-sfx\",\"third-intelligence/Haas-ja-v1.0\"]",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8791efb5bfab3e165adc67e79e305a60ce7a3223",
-   "new_value": "24c7a4e2fa535b7596efeb60360ad1fc62dddeb3",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "de0e1200d04632024404c310c9507b3488bde0e9",
-   "new_value": "9151555993ee864d8d6948d583466eb828e8763d",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-12-04",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "3022e543de5186f1604a85d8e95410fcc3aac64c",
-   "new_value": "98f25dfa6e20b4cf5cb0e902170a85fba933e4ec",
-   "external_id": "ai-coustics/quail-voice-focus"
   }
  ]
 }
