@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T03:10:08Z",
- "last_success": "2026-12-12T03:10:06Z",
+ "generated_at": "2026-12-13T03:10:10Z",
+ "last_success": "2026-12-13T03:10:07Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 97969,
- "entities": 1778,
+ "observations": 98969,
+ "entities": 1785,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -101,7 +101,8 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -200,25 +201,26 @@
   "2026-12-09": "success",
   "2026-12-10": "success",
   "2026-12-11": "success",
-  "2026-12-12": "success"
+  "2026-12-12": "success",
+  "2026-12-13": "success"
  },
- "days_covered": 96,
+ "days_covered": 97,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 16,
-  "low": 124955,
-  "medium": 805
+  "low": 126345,
+  "medium": 807
  },
- "declared": 1638,
- "has_file": 459,
- "gap": 1195,
+ "declared": 1645,
+ "has_file": 463,
+ "gap": 1198,
  "undeclared": 140,
- "gated": 51,
+ "gated": 52,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 937,
-   "nofile": 733
+   "total": 943,
+   "nofile": 736
   },
   {
    "lic": "mit",
@@ -227,7 +229,7 @@
   },
   {
    "lic": "other",
-   "total": 231,
+   "total": 232,
    "nofile": 88
   },
   {
@@ -267,14 +269,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-11T13:31:14Z",
-  "archives_ok": 97,
+  "pulled_at": "2026-12-12T16:00:47Z",
+  "archives_ok": 98,
   "archives_failed": 0,
-  "mirror_kb": 337088,
-  "hours_ago": 13.7,
+  "mirror_kb": 341380,
+  "hours_ago": 11.2,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-13",
+   "archive_path": "data/raw/huggingface/2026-12-13.jsonl.gz",
+   "archive_sha256": "4adbc9004352580dc461bfe41546401715b2b21c51736dea85230e20744fbe40",
+   "merkle_root": "21b4bf9c93092aed8528a7c03f7a3e506942650eb982a9371aaee4cb9f3e7dd2"
+  },
   {
    "d": "2026-12-12",
    "archive_path": "data/raw/huggingface/2026-12-12.jsonl.gz",
@@ -328,12 +336,6 @@
    "archive_path": "data/raw/huggingface/2026-12-02.jsonl.gz",
    "archive_sha256": "69e9ff48baf504464dc9aee2c4c7b0e838d90561f0395bf99e2d95b7f9560c11",
    "merkle_root": "801c9fc7d834d8a465dbe60457fcf98f9296a358566477b4b83a8d9e80ca75f4"
-  },
-  {
-   "d": "2026-12-01",
-   "archive_path": "data/raw/huggingface/2026-12-01.jsonl.gz",
-   "archive_sha256": "62e80ad8bb986abba14adb2b35cc6a8dafa10fba82a40c6ec9c44642c14952df",
-   "merkle_root": "930e78e22440aa14b0b0eef5347f71458dc069f98955dd073f26b0fe3feb0295"
   }
  ],
  "calendar": [
@@ -736,9 +738,29 @@
   {
    "date": "2026-12-12",
    "status": "success"
+  },
+  {
+   "date": "2026-12-13",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-13",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "6aecddb4140ff60aed1b5869975ce91adb5af1ec",
+   "new_value": "00c3373056f029e51c465e8ec108c41046bbad54",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-13",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "bc4ff4c252410549ee91f5abb6c6e106d567b195",
+   "new_value": "cabb35546bb6bbe41b9ceaae5a19cf5bbf861e66",
+   "external_id": "DeepBeepMeep/MiniMax-H3"
+  },
   {
    "detected_date": "2026-12-12",
    "severity": "medium",
@@ -1042,22 +1064,6 @@
    "old_value": "3d1e574e197542d0609eb1a29729cdb6e8498602",
    "new_value": "57f0a3b65a7de902caea6825b1c6bd6d940f2276",
    "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
-  },
-  {
-   "detected_date": "2026-12-09",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "4bcd4fe6e84c725270e24ef55865bbda0b0db246",
-   "new_value": "95e7771c7eddf10c46201b6f425bf03d353b175c",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-09",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "096fef2f967efa50c25529adda0c59637e2b4477",
-   "new_value": "228c0f88c3f6c4dcb8f70997e8390b0a1f6d3f2b",
-   "external_id": "DavidAU/Qwen3.8-Flash-Next-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF"
   }
  ]
 }
