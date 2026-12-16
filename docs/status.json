@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T03:10:06Z",
- "last_success": "2026-12-15T03:10:04Z",
+ "generated_at": "2026-12-16T03:10:06Z",
+ "last_success": "2026-12-16T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 100969,
- "entities": 1798,
+ "observations": 101969,
+ "entities": 1807,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -104,7 +104,8 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -206,25 +207,26 @@
   "2026-12-12": "success",
   "2026-12-13": "success",
   "2026-12-14": "success",
-  "2026-12-15": "success"
+  "2026-12-15": "success",
+  "2026-12-16": "success"
  },
- "days_covered": 99,
+ "days_covered": 100,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 129128,
-  "medium": 834
+  "low": 130485,
+  "medium": 850
  },
- "declared": 1659,
- "has_file": 470,
- "gap": 1205,
+ "declared": 1668,
+ "has_file": 473,
+ "gap": 1211,
  "undeclared": 139,
- "gated": 53,
+ "gated": 54,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 954,
-   "nofile": 741
+   "total": 961,
+   "nofile": 747
   },
   {
    "lic": "mit",
@@ -233,7 +235,7 @@
   },
   {
    "lic": "other",
-   "total": 232,
+   "total": 234,
    "nofile": 88
   },
   {
@@ -273,14 +275,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-14T15:36:52Z",
-  "archives_ok": 100,
+  "pulled_at": "2026-12-15T13:31:15Z",
+  "archives_ok": 101,
   "archives_failed": 0,
-  "mirror_kb": 349940,
-  "hours_ago": 11.6,
+  "mirror_kb": 354176,
+  "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-16",
+   "archive_path": "data/raw/huggingface/2026-12-16.jsonl.gz",
+   "archive_sha256": "e58d6a45a22ca34dfb3ce7b662f80f457d202358984649046ea0e169791ef5b0",
+   "merkle_root": "a4c2bf645d46e3477b8b6a21073b35640aace07ca3bddaaec459f7cdb2b2fbb7"
+  },
   {
    "d": "2026-12-15",
    "archive_path": "data/raw/huggingface/2026-12-15.jsonl.gz",
@@ -334,12 +342,6 @@
    "archive_path": "data/raw/huggingface/2026-12-07.jsonl.gz",
    "archive_sha256": "14d0ad0d2528ac8ee76fee1ca680220115fe28af1076282daf1d923808ddd6fb",
    "merkle_root": "76f17a31ada9e59090ee5ee8cda537e31d715ae61e516c8287083472c89b15eb"
-  },
-  {
-   "d": "2026-12-04",
-   "archive_path": "data/raw/huggingface/2026-12-04.jsonl.gz",
-   "archive_sha256": "7ca8deea7751cfe61af73655cf0a169af8dc09e837a7c16b327f377cb4bb6c12",
-   "merkle_root": "99a464bf7028369b327c6820bdc4afea6e65c674d9f25e2832c98518b02a785c"
   }
  ],
  "calendar": [
@@ -754,9 +756,141 @@
   {
    "date": "2026-12-15",
    "status": "success"
+  },
+  {
+   "date": "2026-12-16",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a57812c4b19d366342cfa0ceab1ba5ecb71218ba",
+   "new_value": "f3137f2769ed04a32a8c895e8eafbbb18e7c350b",
+   "external_id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e08465b2f3f37880013d12acda9e05fafaa01036",
+   "new_value": "ea4df0da3fbb4f177ef21ebb3c6b01e6862de016",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "799b1b64ef970a6929eaca6894907e9ef1963b65",
+   "new_value": "29b0f82984a46548aaa2003b22908667a90f36ec",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8f85a88842a4298437b869364cece85eb4fd71cf",
+   "new_value": "5f12303f04a298564d8dedf7c5061d608f7fe924",
+   "external_id": "AtomicChat/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "9b00984b3295caa0122475354bc0e8d2000657a0",
+   "new_value": "50dc91ece433e887b0d48a5e35bb5fe608160c7b",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "7b3aca37f1a8447cf60e64108a0e6ae12a5cec2b",
+   "new_value": "8a5d57eed622a72f0f9da3b7ff81a3f51ed1de54",
+   "external_id": "sfumato-ai/MiniMax-H3-INT4"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "5ad37d0645bfce69cab202c1077fad1243e25bed",
+   "new_value": "6a7eea27f3085e7e74834fc20e4267ef8665f4db",
+   "external_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fde27ca96fb02865c677d689a453ae23e826ddfb",
+   "new_value": "e986e975935d96b01f491dd9f9bf4ca9dce112d5",
+   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "4d8ae58fb4b3d26bba0f1e28ba948d7f6b3f8ff3",
+   "new_value": "e5ee965b0e90036a224b01b8106a34608f6bf99c",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "30edc03f71e9b1a5ed34cc44f265f130388b5730",
+   "new_value": "fdbb6ca2b1abb2d19602d2791f9993ff770a0e5e",
+   "external_id": "jesdga/Hy4-flash-Basalt"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d62c217ee28330fa0ed71d932009d30bec97052b",
+   "new_value": "6b5e2cd7e596e545d9657fb48e580d408285dce6",
+   "external_id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "04e6599c57eb043058f1514ce4491f0b730601f3",
+   "new_value": "ed08fecacac75c3f948067e2a608a09251cd4e7f",
+   "external_id": "jesdga/Qwen3.8-Flash-Next-Basalt"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "85a0187096046badc0a71ab6bd6be182ab06c0f4",
+   "new_value": "ac1ced10fad08fc720546129b2470cbc1d9979dc",
+   "external_id": "LBH-123-AI/Minimax_h3_latent_Upscaler"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fc9cb07234fcc5d61d7c8335571e45136cc6b48e",
+   "new_value": "d9c78aae9075d7ac7d638b4e75e64e35022c7bb4",
+   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fc86a388b431f1858d576f742165d0f5081f9897",
+   "new_value": "31d020e2232c142360cfd30ee3cf52b1e045ec81",
+   "external_id": "ampixa/sanoTTS"
+  },
+  {
+   "detected_date": "2026-12-16",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "548b081b382991e758257d6c5c3b1e4e19cf7b76",
+   "new_value": "214e0b123dd19b9f10f5c32ef9d92b5e9781a341",
+   "external_id": "DeepBeepMeep/Wan2.1"
+  },
   {
    "detected_date": "2026-12-15",
    "severity": "medium",
@@ -948,134 +1082,6 @@
    "old_value": "aeef17d7fa51d753ab7d1004ddb4f218a95d756d",
    "new_value": "9fe7b18187b02e4bd403f353e5aeea130b471111",
    "external_id": "lopi999/Wan2.2-I2V_General-NSFW-LoRA"
-  },
-  {
-   "detected_date": "2026-12-14",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c8d6992c4303fa930fdf2888aca70be96aef3aa4",
-   "new_value": "fc341b1cf713348e3421a32dd1ad369b8332a5d6",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-14",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "0f8445c84c2ce40aa97c6b1d4f12cc1390dc1a42",
-   "new_value": "fae6a00409d2eca299624e8690f8f15617c4552e",
-   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-14",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "72ad9e997d03724e100aa0ca86200cd67ab5e8f2",
-   "new_value": "fc86a388b431f1858d576f742165d0f5081f9897",
-   "external_id": "ampixa/sanoTTS"
-  },
-  {
-   "detected_date": "2026-12-14",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
-   "new_value": "8ac4df77b9c9a88c571b3b5b3fc8242880d4df45",
-   "external_id": "bkai-foundation-models/vietnamese-bi-encoder"
-  },
-  {
-   "detected_date": "2026-12-13",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6aecddb4140ff60aed1b5869975ce91adb5af1ec",
-   "new_value": "00c3373056f029e51c465e8ec108c41046bbad54",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-12-13",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "bc4ff4c252410549ee91f5abb6c6e106d567b195",
-   "new_value": "cabb35546bb6bbe41b9ceaae5a19cf5bbf861e66",
-   "external_id": "DeepBeepMeep/MiniMax-H3"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6ba5bc819e01bb6fc68d76eaca633912b0651b24",
-   "new_value": "9d7d7a9d4d913c358be99a4e760ad3e44bdc8c09",
-   "external_id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "15a302075e11010dfdbfd4735e1b85277470c6b0",
-   "new_value": "d95fb6fd1c03e1e0a9b638787d64fc68a5a9d7ac",
-   "external_id": "tracinginsights/tif1-lfm3-runs"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "85fec6d4b735ad87332d903e8e1345098b350ca6",
-   "new_value": "2ca7518bd9ed7999fc50737d86be3722130be6fd",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
-   "new_value": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
-   "external_id": "thinkingmachines/Inkling-2-Mini"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "base_model_ref",
-   "old_value": null,
-   "new_value": "thinkingmachines/Inkling-2-Mini-Base",
-   "external_id": "thinkingmachines/Inkling-2-Mini"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "4fb875b2d5464e9e0db9071a43d78f9786720b03",
-   "new_value": "fde27ca96fb02865c677d689a453ae23e826ddfb",
-   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8e83888d9935112e126c806a859fa32c17a6cba7",
-   "new_value": "4506910f25535c114bb2139213518677e6c1335e",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "220263cd4e7087d6f95292b1facd6445b2326a07",
-   "new_value": "dbc6fe05b1d4f517c2a7f166f092b7ff91c844fd",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "598f2ceedba9e1e5821dcb1c83e8530707069928",
-   "new_value": "30edc03f71e9b1a5ed34cc44f265f130388b5730",
-   "external_id": "jesdga/Hy4-flash-Basalt"
-  },
-  {
-   "detected_date": "2026-12-12",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "621661e913cb76e363bf14235667d3b5c0f787d4",
-   "new_value": "d62c217ee28330fa0ed71d932009d30bec97052b",
-   "external_id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt"
   }
  ]
 }
