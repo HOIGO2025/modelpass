@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T03:10:08Z",
- "last_success": "2026-12-18T03:10:05Z",
+ "generated_at": "2026-12-19T03:10:06Z",
+ "last_success": "2026-12-19T03:10:03Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 103969,
- "entities": 1824,
+ "observations": 104969,
+ "entities": 1831,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -107,7 +107,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -212,35 +213,36 @@
   "2026-12-15": "success",
   "2026-12-16": "success",
   "2026-12-17": "success",
-  "2026-12-18": "success"
+  "2026-12-18": "success",
+  "2026-12-19": "success"
  },
- "days_covered": 102,
+ "days_covered": 103,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 133193,
-  "medium": 881
+  "low": 134531,
+  "medium": 896
  },
- "declared": 1684,
- "has_file": 478,
- "gap": 1222,
+ "declared": 1691,
+ "has_file": 479,
+ "gap": 1228,
  "undeclared": 140,
  "gated": 54,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 971,
-   "nofile": 754
+   "total": 976,
+   "nofile": 758
   },
   {
    "lic": "mit",
-   "total": 294,
-   "nofile": 239
+   "total": 295,
+   "nofile": 240
   },
   {
    "lic": "other",
-   "total": 236,
-   "nofile": 89
+   "total": 237,
+   "nofile": 90
   },
   {
    "lic": "cc-by-nc-4.0",
@@ -279,14 +281,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-17T13:31:16Z",
-  "archives_ok": 103,
+  "pulled_at": "2026-12-18T13:31:19Z",
+  "archives_ok": 104,
   "archives_failed": 0,
-  "mirror_kb": 362640,
+  "mirror_kb": 366988,
   "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-19",
+   "archive_path": "data/raw/huggingface/2026-12-19.jsonl.gz",
+   "archive_sha256": "91126f6cfc2ab4762d9f0f4caf6805cc8609d62e8c075ea2fee8fca8f66a2c2a",
+   "merkle_root": "70b657fdd7443df213fca8c1437b143d81a0d8a527940c86bfeced6a361bbcf8"
+  },
   {
    "d": "2026-12-18",
    "archive_path": "data/raw/huggingface/2026-12-18.jsonl.gz",
@@ -340,12 +348,6 @@
    "archive_path": "data/raw/huggingface/2026-12-10.jsonl.gz",
    "archive_sha256": "cc5a626d3649f9ad119a13edaef55f8e952256d74c802e34b8b8f1f8583ffab1",
    "merkle_root": "1041e06c158421d33a5dcd48f62b1d5a175042997345a9b4b023aed35aa88aa0"
-  },
-  {
-   "d": "2026-12-09",
-   "archive_path": "data/raw/huggingface/2026-12-09.jsonl.gz",
-   "archive_sha256": "2a055714cde15f2d47f3982a5d1d444615eef4488e06d999db4152a66f27e38e",
-   "merkle_root": "408f6661ec0e53e12d8e269c881b4df7937d80a9c82eba689684dfa2c3298c2b"
   }
  ],
  "calendar": [
@@ -772,9 +774,133 @@
   {
    "date": "2026-12-18",
    "status": "success"
+  },
+  {
+   "date": "2026-12-19",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "2370588d40897ed5d0c189e4bfad05edb5fddba0",
+   "new_value": "1e350a449593b6c9b260ddd514fce81d7bfa714a",
+   "external_id": "jesdga/DeepSeek-V4.1-Flash-1214-Basalt"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d9628b8f6263f62adac41828e546b32541b98054",
+   "new_value": "2110d09d04545f2bd855520ec80da3fb22301471",
+   "external_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "660ec6cb76afef682697c24d03c331ee2d9c0d05",
+   "new_value": "13978aa0c053a7fc10fd10b8e68daf6bb4627f10",
+   "external_id": "ukisai/Swift-Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "eeb1d06e86b4bbbbd9bef6eae76f38b1829cadd2",
+   "new_value": "4a7254bd60caa6093cab3ca59bed1d59dae09bb0",
+   "external_id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "2921b8821772b0bd10a04456863d21abf9d2f283",
+   "new_value": "8843977b1f3340c2bd8d7082692809ad5189e33c",
+   "external_id": "Zyphra/ZONOS3-Mini"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fdbb6ca2b1abb2d19602d2791f9993ff770a0e5e",
+   "new_value": "fc0b6688915872ad3fbb1287372949061677f43c",
+   "external_id": "jesdga/Hy4-flash-Basalt"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "442e28ec9d89d9e732ddea2f0b9e017db20730a8",
+   "new_value": "d258ed882da9a5105cc9dfce55af15b6cb63ae62",
+   "external_id": "LoyalAI/Underdog-Saluki-27B-1.0"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "6b5e2cd7e596e545d9657fb48e580d408285dce6",
+   "new_value": "052bec6e9c4ce4382107ef4cee23de8f2c2989b5",
+   "external_id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "ed08fecacac75c3f948067e2a608a09251cd4e7f",
+   "new_value": "b6a694483e1b7b5608b573830874ebaac1134359",
+   "external_id": "jesdga/Qwen3.8-Flash-Next-Basalt"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "1dd15c1ab04f851bda3e2978760fa1cd9299d413",
+   "new_value": "66cbabb0941da64678170c1d0addc044f84c3d99",
+   "external_id": "sarahai/uzbek-stt-3"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8bfdd064e2e6ef207e4dea58a56a57a9f9f7e2ff",
+   "new_value": "fee88f678e715e18089c2587d20e644d33014756",
+   "external_id": "ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "98a6100719e3aafa186041089b71c7b48390dbe1",
+   "new_value": "5d6423ac2dfff691bddbf9614f1a11f6435145d9",
+   "external_id": "ukisai/Swift-Qwen3.8-27B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d74895bbe5db4bec1e0024e7cc87d59c02d7631a",
+   "new_value": "c4cfda69c6a21471c3cc4f2afe95827e84677165",
+   "external_id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "9cf8c8db0f83fb4582f15381f8fb1a7c1b0b9ca2",
+   "new_value": "1ca99aae748b4b01f609fa51eb23682ee5f00b85",
+   "external_id": "ggml-org/gemma-4-26B-A4B-it-GGUF"
+  },
+  {
+   "detected_date": "2026-12-19",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "93f3f6a8938ee922b784cf4e5b4203cd3428df8f",
+   "new_value": "40810e10af3567962da08f06a982d795f4238bd5",
+   "external_id": "ibm-granite/granite-4.2-8b-GGUF"
+  },
   {
    "detected_date": "2026-12-18",
    "severity": "medium",
@@ -974,126 +1100,6 @@
    "old_value": "3c9e02aa2792225e4e370c9c287a57e55736fb01",
    "new_value": "6caa70189305b68df01eab77b343823aed4e9186",
    "external_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6c53236736438106c23220fabde892f576062eca",
-   "new_value": "5ede997751425f6c397cd8665c02a51ffd9d32c1",
-   "external_id": "FastVideo/FastVideo-FastH3-Comfy"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "9dcee51692e6540f697141fc98b097e3c96492a3",
-   "new_value": "430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a",
-   "external_id": "antirez/deepseek-v4.1-flash-gguf"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "base_model_ref",
-   "old_value": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "new_value": "[\"deepseek-ai/DeepSeek-V4.1-Flash\",\"deepseek-ai/DeepSeek-V4.1-Flash-1017\",\"deepseek-ai/DeepSeek-V4.1-Flash-1214\"]",
-   "external_id": "antirez/deepseek-v4.1-flash-gguf"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "214e0b123dd19b9f10f5c32ef9d92b5e9781a341",
-   "new_value": "e8e76206ca9a5bcf3ad623a9f11e3fe2563795bd",
-   "external_id": "DeepBeepMeep/Wan2.1"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d10b30545a7488e023baf7e34833c26a431734d7",
-   "new_value": "6cfb9fb92f11caa4c99665eff95f9ed44daad818",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "2769294da9567371363522aac9bbcfdd19447add",
-   "new_value": "8160ae27f7475eb76809dc4ac296817a05fc60e8",
-   "external_id": "mistralai/Voxtral-Mini-4B-Realtime-2602"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "a57812c4b19d366342cfa0ceab1ba5ecb71218ba",
-   "new_value": "f3137f2769ed04a32a8c895e8eafbbb18e7c350b",
-   "external_id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e08465b2f3f37880013d12acda9e05fafaa01036",
-   "new_value": "ea4df0da3fbb4f177ef21ebb3c6b01e6862de016",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "799b1b64ef970a6929eaca6894907e9ef1963b65",
-   "new_value": "29b0f82984a46548aaa2003b22908667a90f36ec",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8f85a88842a4298437b869364cece85eb4fd71cf",
-   "new_value": "5f12303f04a298564d8dedf7c5061d608f7fe924",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "9b00984b3295caa0122475354bc0e8d2000657a0",
-   "new_value": "50dc91ece433e887b0d48a5e35bb5fe608160c7b",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "7b3aca37f1a8447cf60e64108a0e6ae12a5cec2b",
-   "new_value": "8a5d57eed622a72f0f9da3b7ff81a3f51ed1de54",
-   "external_id": "sfumato-ai/MiniMax-H3-INT4"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "5ad37d0645bfce69cab202c1077fad1243e25bed",
-   "new_value": "6a7eea27f3085e7e74834fc20e4267ef8665f4db",
-   "external_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fde27ca96fb02865c677d689a453ae23e826ddfb",
-   "new_value": "e986e975935d96b01f491dd9f9bf4ca9dce112d5",
-   "external_id": "jesdga/Qwen4-35B-A3B-Basalt"
-  },
-  {
-   "detected_date": "2026-12-16",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "4d8ae58fb4b3d26bba0f1e28ba948d7f6b3f8ff3",
-   "new_value": "e5ee965b0e90036a224b01b8106a34608f6bf99c",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
   }
  ]
 }
