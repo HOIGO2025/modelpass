@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T03:10:06Z",
- "last_success": "2026-12-19T03:10:03Z",
+ "generated_at": "2026-12-20T03:10:07Z",
+ "last_success": "2026-12-20T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 104969,
- "entities": 1831,
+ "observations": 105969,
+ "entities": 1842,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -108,7 +108,8 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -214,35 +215,36 @@
   "2026-12-16": "success",
   "2026-12-17": "success",
   "2026-12-18": "success",
-  "2026-12-19": "success"
+  "2026-12-19": "success",
+  "2026-12-20": "success"
  },
- "days_covered": 103,
+ "days_covered": 104,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 134531,
-  "medium": 896
+  "low": 135826,
+  "medium": 905
  },
- "declared": 1691,
- "has_file": 479,
- "gap": 1228,
- "undeclared": 140,
+ "declared": 1701,
+ "has_file": 484,
+ "gap": 1233,
+ "undeclared": 141,
  "gated": 54,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 976,
-   "nofile": 758
+   "total": 981,
+   "nofile": 762
   },
   {
    "lic": "mit",
-   "total": 295,
+   "total": 297,
    "nofile": 240
   },
   {
    "lic": "other",
-   "total": 237,
-   "nofile": 90
+   "total": 239,
+   "nofile": 91
   },
   {
    "lic": "cc-by-nc-4.0",
@@ -281,14 +283,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-18T13:31:19Z",
-  "archives_ok": 104,
+  "pulled_at": "2026-12-19T13:31:21Z",
+  "archives_ok": 105,
   "archives_failed": 0,
-  "mirror_kb": 366988,
+  "mirror_kb": 371016,
   "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-20",
+   "archive_path": "data/raw/huggingface/2026-12-20.jsonl.gz",
+   "archive_sha256": "124a98399f698582ea762a292713d04489476a289a25040424b53437be8d5e47",
+   "merkle_root": "1927172d354acaac433549bc3dbe87c9979218400e189cc6b3747127af92749f"
+  },
   {
    "d": "2026-12-19",
    "archive_path": "data/raw/huggingface/2026-12-19.jsonl.gz",
@@ -342,12 +350,6 @@
    "archive_path": "data/raw/huggingface/2026-12-11.jsonl.gz",
    "archive_sha256": "96aa64ab0a6d775efac2e4364bc05577b2e6eef2c5d8f662ee65d47ec9256f0c",
    "merkle_root": "beef8e3c665b2b33f8057031370172954101b17dbdc9be3aa4e5523ec704389f"
-  },
-  {
-   "d": "2026-12-10",
-   "archive_path": "data/raw/huggingface/2026-12-10.jsonl.gz",
-   "archive_sha256": "cc5a626d3649f9ad119a13edaef55f8e952256d74c802e34b8b8f1f8583ffab1",
-   "merkle_root": "1041e06c158421d33a5dcd48f62b1d5a175042997345a9b4b023aed35aa88aa0"
   }
  ],
  "calendar": [
@@ -778,9 +780,85 @@
   {
    "date": "2026-12-19",
    "status": "success"
+  },
+  {
+   "date": "2026-12-20",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d08636e859248c83d79e0e66c6d08d1d73f89e2f",
+   "new_value": "b46f1a78a90126ed8a3964b1ecbe962aa6701aed",
+   "external_id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "2110d09d04545f2bd855520ec80da3fb22301471",
+   "new_value": "91bb6f10b43a20f6213676041b0e9dcf84c738d4",
+   "external_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "fc341b1cf713348e3421a32dd1ad369b8332a5d6",
+   "new_value": "66459109d70f752ff80b4ba83df94ffa84fabdb5",
+   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "31d020e2232c142360cfd30ee3cf52b1e045ec81",
+   "new_value": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+   "external_id": "ampixa/sanoTTS"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "1259cf16cd0b655ba691a32fb46a409142762972",
+   "new_value": "c3acd74387f9d63eb949b89a0ae931d359a64583",
+   "external_id": "WarmBloodAban/Minimax-h3_Singularity"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "42433e90dad95123ab87729fd7011e7110629556",
+   "new_value": "d51d4c66ed6602a87bb6db31e61f0517e04cac22",
+   "external_id": "openbmb/MiniCPM5-2B"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e8e76206ca9a5bcf3ad623a9f11e3fe2563795bd",
+   "new_value": "5c1fe0ede8c1c46c26121322e1bfd1faf027c7ac",
+   "external_id": "DeepBeepMeep/Wan2.1"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "cabb35546bb6bbe41b9ceaae5a19cf5bbf861e66",
+   "new_value": "a0b65d6a0a6b4f1f5353767695997408103703af",
+   "external_id": "DeepBeepMeep/MiniMax-H3"
+  },
+  {
+   "detected_date": "2026-12-20",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4",
+   "new_value": "ee8863f3d5a45cee9a24359528309b5b8b8ced06",
+   "external_id": "ZhengPeng7/BiRefNet"
+  },
   {
    "detected_date": "2026-12-19",
    "severity": "medium",
@@ -1028,78 +1106,6 @@
    "old_value": "29ec3766d36d6f73f0696f85560a422f50e8498c",
    "new_value": "915ec4364a8c2ad819c5cbfaf17fb092943969b0",
    "external_id": "amazon/chronos-2"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ea4df0da3fbb4f177ef21ebb3c6b01e6862de016",
-   "new_value": "6e9fe5b00021fe8b28d062e8467598b855819dc0",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "29b0f82984a46548aaa2003b22908667a90f36ec",
-   "new_value": "d058455920332244d3c82aafba8640d805dbbeef",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "5f12303f04a298564d8dedf7c5061d608f7fe924",
-   "new_value": "91379ee79ca18743a7345f79ef40b70574eca8cb",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "50dc91ece433e887b0d48a5e35bb5fe608160c7b",
-   "new_value": "3f9acd6430acda98cd9996cc2fa5e68a58acae51",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "8a5d57eed622a72f0f9da3b7ff81a3f51ed1de54",
-   "new_value": "8d84e5ea06fcb341efb78478c2f5a947452f34d9",
-   "external_id": "sfumato-ai/MiniMax-H3-INT4"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6a7eea27f3085e7e74834fc20e4267ef8665f4db",
-   "new_value": "38e9fe264223145a2c0b52e77d569da0a1161e9f",
-   "external_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e5ee965b0e90036a224b01b8106a34608f6bf99c",
-   "new_value": "f0341d188c5a9b7b1189705216afc071a94646c7",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "c5893d418e162b9f841ae179dc767afefff73831",
-   "new_value": "42d43f72723557a6efef7c52318a3833a8c99452",
-   "external_id": "nvidia/Kumo-Tabular"
-  },
-  {
-   "detected_date": "2026-12-17",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "3c9e02aa2792225e4e370c9c287a57e55736fb01",
-   "new_value": "6caa70189305b68df01eab77b343823aed4e9186",
-   "external_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4"
   }
  ]
 }
