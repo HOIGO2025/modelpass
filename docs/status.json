@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T03:10:07Z",
- "last_success": "2026-12-20T03:10:04Z",
+ "generated_at": "2026-12-21T03:10:07Z",
+ "last_success": "2026-12-21T03:10:04Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 105969,
- "entities": 1842,
+ "observations": 106969,
+ "entities": 1852,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -109,7 +109,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -216,25 +217,26 @@
   "2026-12-17": "success",
   "2026-12-18": "success",
   "2026-12-19": "success",
-  "2026-12-20": "success"
+  "2026-12-20": "success",
+  "2026-12-21": "success"
  },
- "days_covered": 104,
+ "days_covered": 105,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 135826,
-  "medium": 905
+  "low": 137214,
+  "medium": 911
  },
- "declared": 1701,
- "has_file": 484,
- "gap": 1233,
- "undeclared": 141,
+ "declared": 1710,
+ "has_file": 488,
+ "gap": 1238,
+ "undeclared": 142,
  "gated": 54,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 981,
-   "nofile": 762
+   "total": 985,
+   "nofile": 764
   },
   {
    "lic": "mit",
@@ -243,13 +245,13 @@
   },
   {
    "lic": "other",
-   "total": 239,
-   "nofile": 91
+   "total": 243,
+   "nofile": 93
   },
   {
    "lic": "cc-by-nc-4.0",
-   "total": 39,
-   "nofile": 35
+   "total": 40,
+   "nofile": 36
   },
   {
    "lic": "gemma",
@@ -283,14 +285,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-19T13:31:21Z",
-  "archives_ok": 105,
+  "pulled_at": "2026-12-20T13:31:13Z",
+  "archives_ok": 106,
   "archives_failed": 0,
-  "mirror_kb": 371016,
+  "mirror_kb": 375244,
   "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-21",
+   "archive_path": "data/raw/huggingface/2026-12-21.jsonl.gz",
+   "archive_sha256": "827ce84088941d8f06576f486dc7cfcc5e0ca97f7bc7b006630cc75f1cd237bd",
+   "merkle_root": "9f67b09fab393b475eb30a8250d498be4882bed620c7f32458d033a23bd1ffea"
+  },
   {
    "d": "2026-12-20",
    "archive_path": "data/raw/huggingface/2026-12-20.jsonl.gz",
@@ -344,12 +352,6 @@
    "archive_path": "data/raw/huggingface/2026-12-12.jsonl.gz",
    "archive_sha256": "fea353ca9b496206876094646c94cdd1bf73c8fdd6fb39e481f1dea783619fa5",
    "merkle_root": "17c4e4516872c8104f03206f1cde5573882fa7338ea96243b5c2f5798c83d9d2"
-  },
-  {
-   "d": "2026-12-11",
-   "archive_path": "data/raw/huggingface/2026-12-11.jsonl.gz",
-   "archive_sha256": "96aa64ab0a6d775efac2e4364bc05577b2e6eef2c5d8f662ee65d47ec9256f0c",
-   "merkle_root": "beef8e3c665b2b33f8057031370172954101b17dbdc9be3aa4e5523ec704389f"
   }
  ],
  "calendar": [
@@ -784,9 +786,61 @@
   {
    "date": "2026-12-20",
    "status": "success"
+  },
+  {
+   "date": "2026-12-21",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b46f1a78a90126ed8a3964b1ecbe962aa6701aed",
+   "new_value": "ddc45d5ce879ca947f31e9d2da2009d262bdd97a",
+   "external_id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+  },
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "5bbcd65e5429fc4ae0c9227b818781d1a1a0db2a",
+   "new_value": "55b4d3a42a636db479e9949de69cf441049bc06a",
+   "external_id": "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF"
+  },
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "9502d598e5b5d6daf6a52e1d3a4c971a4371f1b1",
+   "new_value": "e5c9406c20463479d440bb0c72b8504b4064bea3",
+   "external_id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt"
+  },
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "66459109d70f752ff80b4ba83df94ffa84fabdb5",
+   "new_value": "a1e747d0ca5cb9c11b99e3d6a4dc1f43562a23da",
+   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
+  },
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "56e64d7fe89ad6c82d8b1827db0affb444e7be01",
+   "new_value": "25d83362a6ed221bb56067aeab34edd3cc3cfbc6",
+   "external_id": "fidel1234/Krea2"
+  },
+  {
+   "detected_date": "2026-12-21",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "6cfb9fb92f11caa4c99665eff95f9ed44daad818",
+   "new_value": "7bf59653219e111a6850422fdbdf27faeb4c3c33",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
   {
    "detected_date": "2026-12-20",
    "severity": "medium",
@@ -1058,54 +1112,6 @@
    "old_value": "5d9f166d69f47aef3401367a7b842e78fe97b121",
    "new_value": "64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3",
    "external_id": "amazon/chronos-bolt-base"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e59be9fd0d4eb34679a85b4e011daf37041e811b",
-   "new_value": "4b641c56451801e75dd3ebfca1402f6b5d62cda4",
-   "external_id": "autogluon/chronos-bolt-base"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ea35bd74269926879396f5c2476288aff9d76406",
-   "new_value": "9612f908c647964d0b31e16ffff1f111bd3b3494",
-   "external_id": "autogluon/chronos-bolt-tiny"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "2e1597a7bae01316fcea6a9da90451890b529096",
-   "new_value": "494c09911d0cf763e05547b502909872afcaeff2",
-   "external_id": "autogluon/chronos-bolt-small"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
-   "new_value": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
-   "external_id": "amazon/chronos-bolt-small"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "60088152a34e242427b44c3100014473a0157d53",
-   "new_value": "8945add6ba8ffced0e4ba5178ddda07b631a5df6",
-   "external_id": "autogluon/chronos-2"
-  },
-  {
-   "detected_date": "2026-12-18",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "29ec3766d36d6f73f0696f85560a422f50e8498c",
-   "new_value": "915ec4364a8c2ad819c5cbfaf17fb092943969b0",
-   "external_id": "amazon/chronos-2"
   }
  ]
 }
