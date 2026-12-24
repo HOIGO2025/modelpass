@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T03:10:07Z",
- "last_success": "2026-12-23T03:10:04Z",
+ "generated_at": "2026-12-24T03:10:06Z",
+ "last_success": "2026-12-24T03:10:03Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 108969,
- "entities": 1871,
+ "observations": 109969,
+ "entities": 1879,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -112,7 +112,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -222,40 +223,41 @@
   "2026-12-20": "success",
   "2026-12-21": "success",
   "2026-12-22": "success",
-  "2026-12-23": "success"
+  "2026-12-23": "success",
+  "2026-12-24": "success"
  },
- "days_covered": 107,
+ "days_covered": 108,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 140059,
-  "medium": 941
+  "low": 141430,
+  "medium": 946
  },
- "declared": 1723,
- "has_file": 497,
- "gap": 1243,
- "undeclared": 148,
+ "declared": 1730,
+ "has_file": 499,
+ "gap": 1248,
+ "undeclared": 149,
  "gated": 55,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 992,
-   "nofile": 768
+   "total": 994,
+   "nofile": 770
   },
   {
    "lic": "mit",
-   "total": 299,
-   "nofile": 241
+   "total": 301,
+   "nofile": 242
   },
   {
    "lic": "other",
-   "total": 247,
+   "total": 248,
    "nofile": 93
   },
   {
    "lic": "cc-by-nc-4.0",
-   "total": 40,
-   "nofile": 36
+   "total": 41,
+   "nofile": 37
   },
   {
    "lic": "gemma",
@@ -264,8 +266,8 @@
   },
   {
    "lic": "cc-by-4.0",
-   "total": 20,
-   "nofile": 16
+   "total": 21,
+   "nofile": 17
   },
   {
    "lic": "cc-by-nc-sa-4.0",
@@ -289,14 +291,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-22T14:38:23Z",
-  "archives_ok": 108,
+  "pulled_at": "2026-12-23T13:31:16Z",
+  "archives_ok": 109,
   "archives_failed": 0,
-  "mirror_kb": 383676,
-  "hours_ago": 12.5,
+  "mirror_kb": 387904,
+  "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-24",
+   "archive_path": "data/raw/huggingface/2026-12-24.jsonl.gz",
+   "archive_sha256": "c80e957c2577a661cd1f51360298d02249973024ee5cb8835cefba0f5b261add",
+   "merkle_root": "09c49c64587a68bd8676d3a9f0f4cfd9488b86556c8d5eff1ea2cbf3e3f8c711"
+  },
   {
    "d": "2026-12-23",
    "archive_path": "data/raw/huggingface/2026-12-23.jsonl.gz",
@@ -350,12 +358,6 @@
    "archive_path": "data/raw/huggingface/2026-12-15.jsonl.gz",
    "archive_sha256": "a8218555a957c8f0c7bf7b211d9e15f877c97290bf2aa11a53f1b23fc40ca62b",
    "merkle_root": "f7b5d652a1387246674429417b36991a41c0a806ff2602916f589e18c2d8a31f"
-  },
-  {
-   "d": "2026-12-14",
-   "archive_path": "data/raw/huggingface/2026-12-14.jsonl.gz",
-   "archive_sha256": "14d09e145b79e8bb5b3dab2ffad6f17bd9cba3f14d0073ef0dd4c7f369d1902f",
-   "merkle_root": "8945fa829c6bebb5c97422e43d8922601d1cf1ca994e6399c8093e2131ed041a"
   }
  ],
  "calendar": [
@@ -802,9 +804,53 @@
   {
    "date": "2026-12-23",
    "status": "success"
+  },
+  {
+   "date": "2026-12-24",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-24",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "cf97138f37af8da2f5cab3c354119d7eba38faa5",
+   "new_value": "c9fc7bd21d621c783227df583d357021caaa937c",
+   "external_id": "Esobold/EsoTest_GGUFs"
+  },
+  {
+   "detected_date": "2026-12-24",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "978ad3b931c9d9970ead2e9d4eceb1f5a0f880d0",
+   "new_value": "f0bb10187aeeb73f3ed0079352d71a12b1cddb03",
+   "external_id": "treehog/kukkiri"
+  },
+  {
+   "detected_date": "2026-12-24",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "0e4e6b12549606d1612300293597d7ed7bb285c4",
+   "new_value": "0a9d1b456a1d36262a7f2bf2196ca9458ce5b314",
+   "external_id": "XHToken/Spark-X2.6-4B-GGUF"
+  },
+  {
+   "detected_date": "2026-12-24",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
+   "new_value": "49c76c581dd9a41693a9d998624a4b95e7d57317",
+   "external_id": "ampixa/sanoTTS"
+  },
+  {
+   "detected_date": "2026-12-24",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d6e986b1948e9245ea6111186e918bbaf6f1fdf8",
+   "new_value": "11e3c47bb075d56ca5ecce2a71efd10a912188a9",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
   {
    "detected_date": "2026-12-23",
    "severity": "medium",
@@ -1084,46 +1130,6 @@
    "old_value": "56e64d7fe89ad6c82d8b1827db0affb444e7be01",
    "new_value": "25d83362a6ed221bb56067aeab34edd3cc3cfbc6",
    "external_id": "fidel1234/Krea2"
-  },
-  {
-   "detected_date": "2026-12-21",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6cfb9fb92f11caa4c99665eff95f9ed44daad818",
-   "new_value": "7bf59653219e111a6850422fdbdf27faeb4c3c33",
-   "external_id": "audio-cpp/audio.cpp-gguf"
-  },
-  {
-   "detected_date": "2026-12-20",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d08636e859248c83d79e0e66c6d08d1d73f89e2f",
-   "new_value": "b46f1a78a90126ed8a3964b1ecbe962aa6701aed",
-   "external_id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
-  },
-  {
-   "detected_date": "2026-12-20",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "2110d09d04545f2bd855520ec80da3fb22301471",
-   "new_value": "91bb6f10b43a20f6213676041b0e9dcf84c738d4",
-   "external_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
-  },
-  {
-   "detected_date": "2026-12-20",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "fc341b1cf713348e3421a32dd1ad369b8332a5d6",
-   "new_value": "66459109d70f752ff80b4ba83df94ffa84fabdb5",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-20",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "31d020e2232c142360cfd30ee3cf52b1e045ec81",
-   "new_value": "7c78916f93f05b7c2252dd540a5354d0d96fcfa5",
-   "external_id": "ampixa/sanoTTS"
   }
  ]
 }
