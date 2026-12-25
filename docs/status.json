@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T03:10:06Z",
- "last_success": "2026-12-24T03:10:03Z",
+ "generated_at": "2026-12-25T03:10:07Z",
+ "last_success": "2026-12-25T03:10:05Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 109969,
- "entities": 1879,
+ "observations": 110969,
+ "entities": 1888,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -113,7 +113,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -224,30 +225,31 @@
   "2026-12-21": "success",
   "2026-12-22": "success",
   "2026-12-23": "success",
-  "2026-12-24": "success"
+  "2026-12-24": "success",
+  "2026-12-25": "success"
  },
- "days_covered": 108,
+ "days_covered": 109,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 141430,
-  "medium": 946
+  "low": 142802,
+  "medium": 950
  },
- "declared": 1730,
- "has_file": 499,
- "gap": 1248,
- "undeclared": 149,
+ "declared": 1737,
+ "has_file": 502,
+ "gap": 1252,
+ "undeclared": 151,
  "gated": 55,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 994,
-   "nofile": 770
+   "total": 1000,
+   "nofile": 773
   },
   {
    "lic": "mit",
-   "total": 301,
-   "nofile": 242
+   "total": 302,
+   "nofile": 243
   },
   {
    "lic": "other",
@@ -291,14 +293,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-23T13:31:16Z",
-  "archives_ok": 109,
+  "pulled_at": "2026-12-24T13:31:18Z",
+  "archives_ok": 110,
   "archives_failed": 0,
-  "mirror_kb": 387904,
+  "mirror_kb": 392124,
   "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-25",
+   "archive_path": "data/raw/huggingface/2026-12-25.jsonl.gz",
+   "archive_sha256": "ecf86df7bd0bb98cbdc0576ee315c3dc70a3a2d9f88201ca46bfef9df9f368bc",
+   "merkle_root": "74411d33020eaa6de4459c1565d8d1235640b89060a3e7779399be71302fc2b9"
+  },
   {
    "d": "2026-12-24",
    "archive_path": "data/raw/huggingface/2026-12-24.jsonl.gz",
@@ -352,12 +360,6 @@
    "archive_path": "data/raw/huggingface/2026-12-16.jsonl.gz",
    "archive_sha256": "e58d6a45a22ca34dfb3ce7b662f80f457d202358984649046ea0e169791ef5b0",
    "merkle_root": "a4c2bf645d46e3477b8b6a21073b35640aace07ca3bddaaec459f7cdb2b2fbb7"
-  },
-  {
-   "d": "2026-12-15",
-   "archive_path": "data/raw/huggingface/2026-12-15.jsonl.gz",
-   "archive_sha256": "a8218555a957c8f0c7bf7b211d9e15f877c97290bf2aa11a53f1b23fc40ca62b",
-   "merkle_root": "f7b5d652a1387246674429417b36991a41c0a806ff2602916f589e18c2d8a31f"
   }
  ],
  "calendar": [
@@ -808,9 +810,45 @@
   {
    "date": "2026-12-24",
    "status": "success"
+  },
+  {
+   "date": "2026-12-25",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-25",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "c9fc7bd21d621c783227df583d357021caaa937c",
+   "new_value": "46ffc384e216164c92b0e2633f6d2810bd072651",
+   "external_id": "Esobold/EsoTest_GGUFs"
+  },
+  {
+   "detected_date": "2026-12-25",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "3ba995f8751337037886369b0753ad7e82fd4c06",
+   "new_value": "841885beea783abb571927518db017c54495d3ee",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-25",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "49c76c581dd9a41693a9d998624a4b95e7d57317",
+   "new_value": "9e70cf18f30607bde2aceffe77133e9bde9c3093",
+   "external_id": "ampixa/sanoTTS"
+  },
+  {
+   "detected_date": "2026-12-25",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "11e3c47bb075d56ca5ecce2a71efd10a912188a9",
+   "new_value": "b0cc520b36ebcf0434a97184224a670677379895",
+   "external_id": "audio-cpp/audio.cpp-gguf"
+  },
   {
    "detected_date": "2026-12-24",
    "severity": "medium",
@@ -1098,38 +1136,6 @@
    "old_value": "b46f1a78a90126ed8a3964b1ecbe962aa6701aed",
    "new_value": "ddc45d5ce879ca947f31e9d2da2009d262bdd97a",
    "external_id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
-  },
-  {
-   "detected_date": "2026-12-21",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "5bbcd65e5429fc4ae0c9227b818781d1a1a0db2a",
-   "new_value": "55b4d3a42a636db479e9949de69cf441049bc06a",
-   "external_id": "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-21",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "9502d598e5b5d6daf6a52e1d3a4c971a4371f1b1",
-   "new_value": "e5c9406c20463479d440bb0c72b8504b4064bea3",
-   "external_id": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt"
-  },
-  {
-   "detected_date": "2026-12-21",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "66459109d70f752ff80b4ba83df94ffa84fabdb5",
-   "new_value": "a1e747d0ca5cb9c11b99e3d6a4dc1f43562a23da",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-21",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "56e64d7fe89ad6c82d8b1827db0affb444e7be01",
-   "new_value": "25d83362a6ed221bb56067aeab34edd3cc3cfbc6",
-   "external_id": "fidel1234/Krea2"
   }
  ]
 }
