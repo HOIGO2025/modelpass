@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T03:10:06Z",
- "last_success": "2026-12-26T03:10:04Z",
+ "generated_at": "2026-12-27T03:10:14Z",
+ "last_success": "2026-12-27T03:10:11Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 111969,
- "entities": 1897,
+ "observations": 112969,
+ "entities": 1901,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -115,7 +115,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -228,25 +229,26 @@
   "2026-12-23": "success",
   "2026-12-24": "success",
   "2026-12-25": "success",
-  "2026-12-26": "success"
+  "2026-12-26": "success",
+  "2026-12-27": "success"
  },
- "days_covered": 110,
+ "days_covered": 111,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 144159,
-  "medium": 969
+  "low": 145540,
+  "medium": 979
  },
- "declared": 1746,
- "has_file": 503,
- "gap": 1260,
+ "declared": 1750,
+ "has_file": 506,
+ "gap": 1261,
  "undeclared": 151,
  "gated": 55,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 1008,
-   "nofile": 781
+   "total": 1012,
+   "nofile": 782
   },
   {
    "lic": "mit",
@@ -295,14 +297,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-25T13:32:03Z",
-  "archives_ok": 111,
+  "pulled_at": "2026-12-26T13:31:11Z",
+  "archives_ok": 112,
   "archives_failed": 0,
-  "mirror_kb": 396380,
-  "hours_ago": 13.6,
+  "mirror_kb": 400600,
+  "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2026-12-27",
+   "archive_path": "data/raw/huggingface/2026-12-27.jsonl.gz",
+   "archive_sha256": "8f65bceffc75591f05e36ca9daf7f748a17467d1fb968074ab415ede634cef47",
+   "merkle_root": "233544993738f2ba7bf28ec807c800a8301434397aa5215c64146c612f1c67b8"
+  },
   {
    "d": "2026-12-26",
    "archive_path": "data/raw/huggingface/2026-12-26.jsonl.gz",
@@ -356,12 +364,6 @@
    "archive_path": "data/raw/huggingface/2026-12-18.jsonl.gz",
    "archive_sha256": "666c8fe3e2d59b96f4d52b4a0a0bd9cf650f9e91319de1c853a9fefba6d64033",
    "merkle_root": "c7b96fe3e36ce2f5af18068d02877a7a5fe47eac37cc78f9d62b2aa84f37e834"
-  },
-  {
-   "d": "2026-12-17",
-   "archive_path": "data/raw/huggingface/2026-12-17.jsonl.gz",
-   "archive_sha256": "03f69a95289ec91487f9e4c74502f317164bbc3c8ff427889ad4e1cf65c7988e",
-   "merkle_root": "74c62bdfba5682fcce0d8006a5465e6899e9a7e5434c957f96f77405ac97fadb"
   }
  ],
  "calendar": [
@@ -820,9 +822,93 @@
   {
    "date": "2026-12-26",
    "status": "success"
+  },
+  {
+   "date": "2026-12-27",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "3f7dcbd09a9103e76778c5cdcdf023dc7b3d061e",
+   "new_value": "8ae65a452d036d82f42d88b8f503dbc9f429e049",
+   "external_id": "Esobold/EsoTest_GGUFs"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "4571b2aa69f5af310c83621802efc039f86a29e7",
+   "new_value": "6b81219a3dbf5a4593e7514b4f1d121bd65fbe6d",
+   "external_id": "florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "da978ed9ea0e2a787b4ae80e759f1f51949d5762",
+   "new_value": "58b1cbd6553fa2e92d0413e93529b7b99fc0d3e2",
+   "external_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "8e2b3b969096a3cd36f5376fb5bca7328a0c624d",
+   "new_value": "0412d7834fa30198394f09c96f38318ba9b437d5",
+   "external_id": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "79bb72667c8003422afb3da0b9c465a890a9ad2a",
+   "new_value": "3da7f9fd95397400b7971529408fd4bfa794a2a6",
+   "external_id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d17a44cc7bc77ec31a1b0eae0234341b3bd5da56",
+   "new_value": "d9c63130688a9293f70112ca50dcf0250b97ab8b",
+   "external_id": "nokeepai/Inkling-2-Mini-Unbound-GGUF"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a1bcf56ea101de8782ae9f47c6f0b5c0abfb37fd",
+   "new_value": "bc34731e015d5f5312929b3fc9e2b3d6cca2c7a2",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a64fe8310bebafc83228dcfb68de6a130a360729",
+   "new_value": "19a00f5405b8df9d51c973a9bbf032b1b25d836f",
+   "external_id": "fidel1234/Krea2"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "6f6c6a8394c32f556c09bea0a06dce0b76a3dc37",
+   "new_value": "5e03901b041cb83facbf323b906751039062fbcd",
+   "external_id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF"
+  },
+  {
+   "detected_date": "2026-12-27",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a",
+   "new_value": "4eeb4ecb485cac2d94a0f489d0bb5c19e2ebe422",
+   "external_id": "antirez/deepseek-v4.1-flash-gguf"
+  },
   {
    "detected_date": "2026-12-26",
    "severity": "medium",
@@ -1062,86 +1148,6 @@
    "old_value": "a7ebbdc4d2d4374b4823a2b07a563cfc7be071c1",
    "new_value": "d80a590524a01086eb7b2dd6af3bdcbc0a3dd085",
    "external_id": "Comfy-Org/Comfy-Tatami"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "be3b453a7cc6e46a46d54e35a9f7c26a55a2cc0b",
-   "new_value": "7d64e929da707bb2a2e4a06135e9c7aa5522d295",
-   "external_id": "florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "7c3e26bf91a5d7614306330505bbfb381cc55022",
-   "new_value": "1f20032ba72973b5c9d87926d2de50c83b406dd4",
-   "external_id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "1bbe0c2ed955f321c3bf6708fb41ee9d9b907a62",
-   "new_value": "8e2b3b969096a3cd36f5376fb5bca7328a0c624d",
-   "external_id": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b2ee9424ddd4a7fba9860d5cf76ce3efad6fba6a",
-   "new_value": "79bb72667c8003422afb3da0b9c465a890a9ad2a",
-   "external_id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "f0da1097633dd7c2f5733e4077cff861be122245",
-   "new_value": "8b0c21abbd86a247864dfe7053506a0cd05441bb",
-   "external_id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "38e9fe264223145a2c0b52e77d569da0a1161e9f",
-   "new_value": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
-   "external_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6b0dba38f61bee699689542ec2a9a82750f04341",
-   "new_value": "d17a44cc7bc77ec31a1b0eae0234341b3bd5da56",
-   "external_id": "nokeepai/Inkling-2-Mini-Unbound-GGUF"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "a1e747d0ca5cb9c11b99e3d6a4dc1f43562a23da",
-   "new_value": "6412b40f9fb593aa62f315317576c2bd3e5326a7",
-   "external_id": "LokkenJP/TenEros_Max_optimized_learned"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "0a1604157a6c659480e779361a61f809451d0d49",
-   "new_value": "a924866d9e6e2ad91fc3c797d3ef28587f021026",
-   "external_id": "gradium/phonon-31m-en"
-  },
-  {
-   "detected_date": "2026-12-23",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "25d83362a6ed221bb56067aeab34edd3cc3cfbc6",
-   "new_value": "4ffa4b72e6f7bfec489c43e88a325c71b37b4e13",
-   "external_id": "fidel1234/Krea2"
   }
  ]
 }
