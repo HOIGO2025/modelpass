@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T03:10:06Z",
- "last_success": "2027-01-01T03:10:03Z",
+ "generated_at": "2027-01-02T03:10:05Z",
+ "last_success": "2027-01-02T03:10:02Z",
  "hours_since_success": 0.0,
  "stale": false,
- "observations": 117969,
- "entities": 1933,
+ "observations": 118969,
+ "entities": 1940,
  "days": [
   "2026-09-04",
   "2026-09-05",
@@ -121,7 +121,8 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "first_day": "2026-09-04",
  "day_status": {
@@ -240,25 +241,26 @@
   "2026-12-29": "success",
   "2026-12-30": "success",
   "2026-12-31": "success",
-  "2027-01-01": "success"
+  "2027-01-01": "success",
+  "2027-01-02": "success"
  },
- "days_covered": 116,
+ "days_covered": 117,
  "days_missing": 4,
  "changes_by_severity": {
   "high": 17,
-  "low": 153173,
-  "medium": 1040
+  "low": 154519,
+  "medium": 1059
  },
- "declared": 1780,
- "has_file": 524,
- "gap": 1275,
+ "declared": 1787,
+ "has_file": 526,
+ "gap": 1280,
  "undeclared": 153,
  "gated": 55,
  "licenses": [
   {
    "lic": "apache-2.0",
-   "total": 1030,
-   "nofile": 792
+   "total": 1035,
+   "nofile": 797
   },
   {
    "lic": "mit",
@@ -267,7 +269,7 @@
   },
   {
    "lic": "other",
-   "total": 257,
+   "total": 259,
    "nofile": 95
   },
   {
@@ -307,14 +309,20 @@
   }
  ],
  "offhost": {
-  "pulled_at": "2026-12-31T13:36:09Z",
-  "archives_ok": 117,
+  "pulled_at": "2027-01-01T13:31:53Z",
+  "archives_ok": 118,
   "archives_failed": 0,
-  "mirror_kb": 421980,
-  "hours_ago": 13.6,
+  "mirror_kb": 426248,
+  "hours_ago": 13.7,
   "stale": false
  },
  "archives": [
+  {
+   "d": "2027-01-02",
+   "archive_path": "data/raw/huggingface/2027-01-02.jsonl.gz",
+   "archive_sha256": "08240b112cb3fa90c6d698d34bf16bd5c59a1189b12d8c3f2ad90eba16e593d2",
+   "merkle_root": "77afecf854399fed3e15be96ad7b9b43341b86ef65dcf4efab7e61f18916b517"
+  },
   {
    "d": "2027-01-01",
    "archive_path": "data/raw/huggingface/2027-01-01.jsonl.gz",
@@ -368,12 +376,6 @@
    "archive_path": "data/raw/huggingface/2026-12-24.jsonl.gz",
    "archive_sha256": "c80e957c2577a661cd1f51360298d02249973024ee5cb8835cefba0f5b261add",
    "merkle_root": "09c49c64587a68bd8676d3a9f0f4cfd9488b86556c8d5eff1ea2cbf3e3f8c711"
-  },
-  {
-   "d": "2026-12-23",
-   "archive_path": "data/raw/huggingface/2026-12-23.jsonl.gz",
-   "archive_sha256": "19025cb534b58c2729ffcdd710a71f23b69aa3910fd69c056b2c45554770aa99",
-   "merkle_root": "657ae6bb50d97939fb60bcda1c1e8ffd34ed0722c427958673e45cdf5280e08b"
   }
  ],
  "calendar": [
@@ -856,9 +858,165 @@
   {
    "date": "2027-01-01",
    "status": "success"
+  },
+  {
+   "date": "2027-01-02",
+   "status": "success"
   }
  ],
  "notable_changes": [
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "6773582f4644c876976fc19a5dc2cad7751680b5",
+   "new_value": "4fbbcb5b665dcda7f8fb90b757c5cb61a9a78de3",
+   "external_id": "KittenML/multimodal.cpp-ggufs"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "base_model_ref",
+   "old_value": "[\"ACE-Music/Ace-Step1.5\",\"ai4bharat/indic-conformer-600m-multilingual\",\"ampixa/sanoTTS\",\"black-forest-labs/flux-3-image-klein\",\"black-forest-labs/FLUX.2-klein-4B\",\"BreezeBlue/Breeze-TTS-2\",\"CohereLabs/cohere-transcribe-2.0\",\"CohereLabs/cohere-transcribe-2.0-nano\",\"fishaudio/drama-3\",\"hexgrad/Kokoro-82M\",\"ideogram-ai/Ideogram-4.6-dev\",\"k2-fsa/OmniVoice\",\"KittenML/kitten-asr-medium-enhanced\",\"KittenML/kitten-asr-small-enhanced\",\"KittenML/kitten-asr-tiny\",\"KittenML/kitten-tts-2\",\"KittenML/kitten-tts-2-mini\",\"KittenML/kitten-tts-2-nano\",\"KittenML/kitten-tts-2-pico\",\"KittenML/kitten-tts-micro-0.8\",\"KittenML/kitten-tts-mini-0.8\",\"KittenML/kitten-tts-nano-0.8\",\"KittenML/kitten-tts-nano-0.8-int8\",\"kyutai/tts-1.6b-en_fr\",\"MIT/ast-finetuned-audioset-10-10-0.4593\",\"nvidia/Nemotron-3-Diarization\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"Lightricks/LTX-2.5\",\"nvidia/parakeet-tdt-0.6b-v3\",\"Oomni/mithi-v1-flash\",\"moonshine-ai/moonshine-streaming-tiny\",\"moonshine-ai/moonshine-streaming-small\",\"moonshine-ai/moonshine-streaming-medium\",\"openai/whisper-large-v3-turbo\",\"pnnbao-ump/VieNeu-TTS-v3-Turbo\",\"Qwen/Qwen-Image-2.1\",\"Qwen/Qwen-Image-2.1-Turbo\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"ResembleAI/chatterbox-turbo\",\"Tongyi-MAI/Z-Image-Turbo\",\"alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1\",\"TelegramMessenger/TinyASR\",\"Wan-AI/Wan2.1-T2V-1.3B\",\"Zyphra/ZONOS3-Mini\",\"Wan-AI/Wan2.2-TI2V-5B\",\"Wespeaker/wespeaker-voxceleb-resnet34-LM\",\"ZhengPeng7/BiRefNet_lite\",\"bgub/pokka\",\"OpenMOSS-Team/MOSS-Image-SFT\",\"openbmb/VoxCPM2\",\"pyannote/speaker-diarization-community-1\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"openai/whisper-base\",\"openai/whisper-small\",\"openai/whisper-large-v3\",\"ResembleAI/chatterbox\",\"Qwen/Qwen-Image-Edit-2511\",\"Wan-AI/Wan2.2-T2V-A14B\"]",
+   "new_value": "[\"ACE-Music/Ace-Step1.5\",\"ai4bharat/indic-conformer-600m-multilingual\",\"ampixa/sanoTTS\",\"black-forest-labs/flux-3-image-klein\",\"black-forest-labs/FLUX.2-klein-4B\",\"BreezeBlue/Breeze-TTS-2\",\"CohereLabs/cohere-transcribe-2.0\",\"CohereLabs/cohere-transcribe-2.0-nano\",\"fishaudio/drama-3\",\"hexgrad/Kokoro-82M\",\"ideogram-ai/Ideogram-4.6-dev\",\"k2-fsa/OmniVoice\",\"KittenML/kitten-asr-medium-enhanced\",\"KittenML/kitten-asr-small-enhanced\",\"KittenML/kitten-asr-tiny\",\"KittenML/kitten-tts-2\",\"KittenML/kitten-tts-2-mini\",\"KittenML/kitten-tts-2-nano\",\"KittenML/kitten-tts-2-pico\",\"KittenML/kitten-tts-micro-0.8\",\"KittenML/kitten-tts-mini-0.8\",\"KittenML/kitten-tts-nano-0.8\",\"KittenML/kitten-tts-nano-0.8-int8\",\"kyutai/tts-1.6b-en_fr\",\"MIT/ast-finetuned-audioset-10-10-0.4593\",\"nvidia/Nemotron-3-Diarization\",\"nvidia/nemotron-3.5-asr-streaming-0.6b\",\"Lightricks/LTX-2.5\",\"nvidia/parakeet-tdt-0.6b-v3\",\"Oomni/mithi-v1-flash\",\"moonshine-ai/moonshine-streaming-tiny\",\"moonshine-ai/moonshine-streaming-small\",\"moonshine-ai/moonshine-streaming-medium\",\"openai/whisper-large-v3-turbo\",\"pnnbao-ump/VieNeu-TTS-v3-Turbo\",\"Qwen/Qwen-Image-2.1\",\"Qwen/Qwen-Image-2.1-Turbo\",\"Qwen/Qwen3-ASR-0.6B\",\"Qwen/Qwen3-TTS-12Hz-0.6B-Base\",\"Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice\",\"Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign\",\"Qwen/Qwen3-TTS-12Hz-1.7B-Base\",\"ResembleAI/chatterbox-turbo\",\"Tongyi-MAI/Z-Image-Turbo\",\"alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1\",\"TelegramMessenger/TinyASR\",\"Wan-AI/Wan2.1-T2V-1.3B\",\"Zyphra/ZONOS3-Mini\",\"Wan-AI/Wan2.2-TI2V-5B\",\"Wespeaker/wespeaker-voxceleb-resnet34-LM\",\"ZhengPeng7/BiRefNet_lite\",\"bgub/pokka\",\"OpenMOSS-Team/MOSS-Image-SFT\",\"openbmb/VoxCPM2\",\"pyannote/speaker-diarization-community-1\",\"Qwen/Qwen3-ForcedAligner-0.6B\",\"Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\",\"openai/whisper-base\",\"openai/whisper-small\",\"openai/whisper-large-v3\",\"ResembleAI/chatterbox\",\"Qwen/Qwen-Image-Edit-2511\",\"Wan-AI/Wan2.2-T2V-A14B\",\"moondream/parakeet-ultra\",\"Supertone/supertonic-3\",\"pipecat-ai/smart-turn-v3\"]",
+   "external_id": "KittenML/multimodal.cpp-ggufs"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "e776aa604097d54d13e75c5325ae3b4cffface3e",
+   "new_value": "581eb0edda62ecfa356869a696973bab292fc32e",
+   "external_id": "etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "61b4d7137493181a8724dc65712645bc5d8a27c3",
+   "new_value": "22c14a8dfce4b619308b1623782a3b3e0906342d",
+   "external_id": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
+   "new_value": "7be7ab16f7cef94ab8c1f3a97d0dcdf12ca981d6",
+   "external_id": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "c5e091638476696c72d1939ba1a9bf0663482a09",
+   "new_value": "ffc28c158fc61cf136d0b191b5d04029626df14c",
+   "external_id": "hachure-ai/Lattice"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "3fd76bcd9f5326712ba894789decbcb910c04384",
+   "new_value": "83ba3df794b5831a6be37b6e9c8cc4713a8b2ed7",
+   "external_id": "treehog/kukkiri"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "584f2b1514dba5d2846779784e1286fc02ed0bdd",
+   "new_value": "03d100ddb43f2b3d28ef82e1481154502c52ee1f",
+   "external_id": "florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "89265a28589e5a4382526be4b02bbf8af441b5ae",
+   "new_value": "6a115b0513c0c3f5e2e82988ec5cafc19b7c3c4c",
+   "external_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "d2347f81bf5a7219307e9ea80528fe574f6c2ab1",
+   "new_value": "9961c606e4eaf18f47f6c232547c2d6e8fd6e51d",
+   "external_id": "ukisai/Swift-Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "7537e20826ed866147741384cc10877f89b8198f",
+   "new_value": "c40a46558f654fdcea54edbee8f59ac9c3734777",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b3eff43c0c4a8912881c4e31a07eef98a398e8de",
+   "new_value": "2aca22931ade7086f2d4e9dfc8b3678164e032c7",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "a3abc45b79ac50ad85d6f20786fc82ec21b10dae",
+   "new_value": "5bd04a5c8cdb8c6b0cd34864ed21b346a934fbd6",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "b54d403283ee53ad944207ef271b902c9ee4799e",
+   "new_value": "62c20cf35089b21f85b6422cd0b37db67f447584",
+   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "63f08081654b32014054edc328c57b7fe65c6d6f",
+   "new_value": "f06a3815cd153c7dbaae96bfd57ab23af5d6c1a4",
+   "external_id": "nphSi/Z-Image-Lora"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "08d1d5f9a9ed03a1c0c26fccf2ca6b75d62026d8",
+   "new_value": "a72e8fba9d1e9bc84433d95403f8ab37463de577",
+   "external_id": "ampixa/sanoTTS"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "629c9a3501c10ba128bf3fa1eebb12af3be03f61",
+   "new_value": "64d83432da6637b9940e9a38e351190ead9fd133",
+   "external_id": "kresnik/wav2vec2-large-xlsr-korean"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "5067796360930a7b9c5e1d76e1ab2b8c6b4cd103",
+   "new_value": "3123ed1faadf5129ac0a7952acc4fa1415c243a1",
+   "external_id": "w11wo/indonesian-roberta-base-posp-tagger"
+  },
+  {
+   "detected_date": "2027-01-02",
+   "severity": "medium",
+   "field": "revision",
+   "old_value": "f7481e6055501a30fb19d090657df9ec1f79ab2c",
+   "new_value": "22eeadb2de60aeb4992a5edbb11fc9440e1ecb03",
+   "external_id": "Alibaba-NLP/gte-reranker-modernbert-base"
+  },
   {
    "detected_date": "2027-01-01",
    "severity": "medium",
@@ -1026,158 +1184,6 @@
    "old_value": "6e9fe5b00021fe8b28d062e8467598b855819dc0",
    "new_value": "7537e20826ed866147741384cc10877f89b8198f",
    "external_id": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d058455920332244d3c82aafba8640d805dbbeef",
-   "new_value": "b3eff43c0c4a8912881c4e31a07eef98a398e8de",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "583dc980699a3b981e9e07844b97bc9cf90e97c2",
-   "new_value": "31061f1c87ae9fb32a97f3068fe98a252910ec4d",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d6be179a3b6b9611b4a9e220afe36ac774a41db3",
-   "new_value": "8e0c58c2d6f9e7d6702cf4b4e00803530802c250",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "3f9acd6430acda98cd9996cc2fa5e68a58acae51",
-   "new_value": "a3abc45b79ac50ad85d6f20786fc82ec21b10dae",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-Strata"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "bcecd41730a26cb047d276ed1597d60eeeff0214",
-   "new_value": "b54d403283ee53ad944207ef271b902c9ee4799e",
-   "external_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
-   "new_value": "0977e82240672727eaeb3e35ea4986292b7cee53",
-   "external_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "84855a7747bf49911a06f27a81c275270bfaa2cb",
-   "new_value": "4b457daad93cca8209d082d2fd50b6e09849460a",
-   "external_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "d0d74a2c0c902631e0865fc589d8ee4a6d52231a",
-   "new_value": "6d245fa6e52a44501a3ed14c4f8ea50dc11157eb",
-   "external_id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "e9a10697334708b3bec654bbf42429917c16271b",
-   "new_value": "5fe412efe3a0fe0e10199fea209c4ea6c380f115",
-   "external_id": "AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b0f357bb729bcf03269e7f138cd4d30060515dee",
-   "new_value": "01ccd4d98e25cc65a0d426b3681e13f513799d05",
-   "external_id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "881a778e306c44920e42536def3e52c3a3ecc7cd",
-   "new_value": "33a70c26c77d6ef798b941fb5cad62de0c2d2533",
-   "external_id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "6a23c5a523377b444af700258dfdc4f4b64ea80d",
-   "new_value": "08d1d5f9a9ed03a1c0c26fccf2ca6b75d62026d8",
-   "external_id": "ampixa/sanoTTS"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "4a4ecb23698f52b4815339b3b3eb16ef75195d5c",
-   "new_value": "5099aa6425400669a013bfb44eed7023d9b8ad9d",
-   "external_id": "AtomicChat/Qwen3.8-Flash-Next-GGUF"
-  },
-  {
-   "detected_date": "2026-12-31",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
-   "new_value": "97b0e6ba305d82002d2ff7be9dded5333f6a2e97",
-   "external_id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
-  },
-  {
-   "detected_date": "2026-12-30",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "aabba3b4719fd57174013a62edaf77c0accb6708",
-   "new_value": "b2826c621855916ecb1bac1f75295396fbda2da9",
-   "external_id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF"
-  },
-  {
-   "detected_date": "2026-12-30",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "79060a2bccf7392371e0c2477c066da1d19c9a77",
-   "new_value": "0447f490e369444ec15a6d5e31fcc6990f41750e",
-   "external_id": "Esobold/EsoTest_GGUFs"
-  },
-  {
-   "detected_date": "2026-12-30",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b068eeccbecff93347583944ec4d42bca763b8ce",
-   "new_value": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
-   "external_id": "unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "detected_date": "2026-12-30",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "9bc8dbd895b28adb36ac57fac317db2db254c504",
-   "new_value": "63f08081654b32014054edc328c57b7fe65c6d6f",
-   "external_id": "nphSi/Z-Image-Lora"
-  },
-  {
-   "detected_date": "2026-12-30",
-   "severity": "medium",
-   "field": "revision",
-   "old_value": "b0cc520b36ebcf0434a97184224a670677379895",
-   "new_value": "0dc9c9307387635eb7731ae879671026c6994824",
-   "external_id": "audio-cpp/audio.cpp-gguf"
   }
  ]
 }
